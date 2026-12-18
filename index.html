@@ -2129,5 +2129,108 @@
   }
 }
 </style>
+  
+<section class="mandir-feedback">
+  <h2>🙏 Feedback & Complaint</h2>
+  <p>Aapke sujhav aur shikayat hamare liye mahatvapurn hain.</p>
+
+  <form action="https://formsubmit.co/YOUR_EMAIL@gmail.com"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+      value="New Mandir Feedback / Complaint">
+
+    <input type="hidden" name="_captcha" value="true">
+
+    <label>Your Name</label>
+    <input type="text" name="Name"
+      placeholder="Apna naam likhein" required>
+
+    <label>Email Address</label>
+    <input type="email" name="Email"
+      placeholder="Apna email likhein" required>
+
+    <label>Mobile Number</label>
+    <input type="tel" name="Mobile"
+      placeholder="Mobile number (optional)">
+
+    <label>Message Type</label>
+    <select name="Message Type" required>
+      <option value="">Select karein</option>
+      <option>Feedback</option>
+      <option>Complaint</option>
+      <option>Suggestion</option>
+      <option>Other</option>
+    </select>
+
+    <label>Subject</label>
+    <input type="text" name="Subject"
+      placeholder="Message ka subject" required>
+
+    <label>Your Message</label>
+    <textarea name="Message" rows="5"
+      placeholder="Apna message yahan likhein..."
+      required></textarea>
+
+    <button type="submit">Submit 🙏</button>
+
+  </form>
+</section>
+
+<style>
+.mandir-feedback {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff9ed;
+  border: 1px solid #e8c47c;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+  color: #713c13;
+}
+
+.mandir-feedback h2 {
+  text-align: center;
+  color: #a64e0c;
+}
+
+.mandir-feedback p {
+  text-align: center;
+}
+
+.mandir-feedback label {
+  display: block;
+  margin: 15px 0 6px;
+  font-weight: bold;
+}
+
+.mandir-feedback input,
+.mandir-feedback select,
+.mandir-feedback textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #dfc18d;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+.mandir-feedback button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #a94d0b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mandir-feedback button:hover {
+  background: #803800;
+}
+</style>
 </body>
 </html>

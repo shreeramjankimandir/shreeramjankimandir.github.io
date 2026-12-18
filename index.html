@@ -1,0 +1,2082 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>श्री श्री 108 राम जानकी मंदिर | SHREE RAM JANKI MANDIR - Greater Noida</title>
+  <meta name="description" content="Official website of Shree Shree 108 Ram Janki Mandir (श्री श्री 108 राम जानकी मंदिर), C-Block, Vidyapati Nagar, Jalpura, Greater Noida. Daily Aarti timings, 2027 Hindu & Bengali Festival Calendar, Eclipses, Gallery, and Temple Seva." />
+  <meta name="keywords" content="Shree Ram Janki Mandir, श्री श्री 108 राम जानकी मंदिर, Jalpura Greater Noida Temple, 2027 Hindu Calendar, 2027 Bengali Calendar, Ram Navami 2027, Aarti Timings" />
+  <link rel="canonical" href="https://shreeramjanki.org" />
+
+  <!-- Google Fonts: Devotional Hindi & Royal English Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@600;700;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saffron: {
+              50: '#FFF7ED',
+              100: '#FFEDD5',
+              500: '#F97316',
+              600: '#E05A1E',
+              700: '#C2410C',
+            },
+            maroon: {
+              700: '#881B22',
+              800: '#6B141A',
+              900: '#4A0C10',
+            },
+            gold: {
+              300: '#F3E5AB',
+              400: '#E6C252',
+              500: '#D4AF37',
+              600: '#B59020',
+            },
+            cream: {
+              50: '#FFFDF9',
+              100: '#FDF9F0',
+              200: '#F7EEDB',
+            }
+          },
+          fontFamily: {
+            hindiSerif: ['"Tiro Devanagari Hindi"', 'serif'],
+            hindiSans: ['"Noto Sans Devanagari"', 'sans-serif'],
+            royal: ['"Cinzel Decorative"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+          },
+          boxShadow: {
+            divine: '0 10px 35px -5px rgba(107, 20, 26, 0.12), 0 4px 14px -2px rgba(212, 175, 55, 0.18)',
+            goldGlow: '0 0 25px rgba(212, 175, 55, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Devotional Styling & Lightweight GPU-accelerated Animations */
+    :root {
+      --saffron: #E05A1E;
+      --maroon: #6B141A;
+      --gold: #D4AF37;
+      --cream: #FDF9F0;
+    }
+
+    body {
+      background-color: #FDF9F0;
+      color: #2D1810;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Mandala Temple Pattern Background */
+    .bg-temple-pattern {
+      background-image: radial-gradient(rgba(212, 175, 55, 0.16) 1px, transparent 1px),
+                        radial-gradient(rgba(224, 90, 30, 0.08) 1px, #FDF9F0 1px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+
+    /* Golden Text Glow */
+    .text-gold-glow {
+      text-shadow: 0 2px 18px rgba(212, 175, 55, 0.55), 0 0 32px rgba(255, 193, 7, 0.25);
+    }
+
+    /* Loading Screen Om Pulse */
+    @keyframes omPulse {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.5)); }
+      50% { transform: scale(1.08); filter: drop-shadow(0 0 24px rgba(224, 90, 30, 0.8)); }
+    }
+    .animate-om {
+      animation: omPulse 2.2s ease-in-out infinite;
+    }
+
+    /* Floating Petals Animation */
+    @keyframes floatPetal {
+      0% {
+        transform: translateY(-10vh) translateX(0) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.85;
+      }
+      85% {
+        opacity: 0.75;
+      }
+      100% {
+        transform: translateY(105vh) translateX(35px) rotate(320deg);
+        opacity: 0;
+      }
+    }
+    .petal {
+      position: absolute;
+      top: -5%;
+      pointer-events: none;
+      animation: floatPetal linear infinite;
+      will-change: transform, opacity;
+    }
+
+    /* Animated Diya Flame */
+    @keyframes flickerFlame {
+      0%, 100% {
+        transform: scale(1) rotate(-1.5deg);
+        opacity: 0.96;
+      }
+      33% {
+        transform: scale(1.06, 0.95) rotate(1.5deg);
+        opacity: 1;
+      }
+      66% {
+        transform: scale(0.96, 1.05) rotate(-0.8deg);
+        opacity: 0.92;
+      }
+    }
+    .diya-flame {
+      transform-origin: 50% 85%;
+      animation: flickerFlame 1.8s ease-in-out infinite;
+    }
+
+    @keyframes haloBreathe {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(1.12); }
+    }
+    .diya-halo {
+      transform-origin: center;
+      animation: haloBreathe 2.6s ease-in-out infinite;
+    }
+
+    /* Slow Mandala Rotation */
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-mandala-slow {
+      animation: slowSpin 75s linear infinite;
+    }
+
+    /* Section Intersection Reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Calendar Month Transition */
+    @keyframes calFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .calendar-animate {
+      animation: calFade 0.35s ease-out forwards;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDF9F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #6B141A;
+    }
+  </style>
+</head>
+<body class="bg-cream-100 text-stone-800 antialiased selection:bg-saffron-600 selection:text-white">
+
+  <!-- =========================================================
+       DEVOTIONAL OM LOADING OVERLAY
+  ========================================================== -->
+  <div id="om-loader" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-gradient-to-b from-maroon-900 via-maroon-800 to-maroon-900 text-cream-100 transition-opacity duration-700">
+    <div class="relative flex items-center justify-center w-28 h-28 mb-5">
+      <div class="absolute inset-0 rounded-full border-2 border-dashed border-gold-400/50 animate-mandala-slow"></div>
+      <svg class="w-16 h-16 text-gold-400 animate-om" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.4"/>
+        <text x="50" y="64" text-anchor="middle" fill="currentColor" font-size="48" font-family="'Tiro Devanagari Hindi', serif">ॐ</text>
+      </svg>
+    </div>
+    <p class="font-hindiSerif text-xl sm:text-2xl text-gold-300 tracking-wide">॥ श्री गणेशाय नमः ॥</p>
+    <p class="mt-1 text-xs uppercase tracking-[0.25em] text-amber-200/80">श्री श्री 108 राम जानकी मंदिर</p>
+  </div>
+
+  <!-- =========================================================
+       TOP DEVOTIONAL RIBBON BAR
+  ========================================================== -->
+  <div class="bg-maroon-900 text-amber-100/95 text-xs border-b border-gold-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="font-hindiSerif text-gold-300 font-medium">॥ जय श्री राम ॥</span>
+        <span class="hidden sm:inline text-amber-200/40">|</span>
+        <span class="hidden md:inline text-amber-100/85">जालपुरा, ग्रेटर नोएडा, उत्तर प्रदेश 201318</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919582907102" class="hover:text-gold-300 transition flex items-center gap-1.5">
+          <span>📞</span>
+          <span>+91 9582907102</span>
+        </a>
+        <span class="text-amber-200/40">|</span>
+        <button onclick="openCalendarFocusMode()" class="text-gold-300 hover:text-white font-semibold underline decoration-gold-500/60 underline-offset-4 transition">
+          📅 पंचांग एवं पर्व कैलेंडर 2027
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION HEADER
+  ========================================================== -->
+  <header class="sticky top-0 z-50 bg-cream-50/95 backdrop-blur-md border-b border-gold-500/30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-20">
+        <!-- Temple Identity Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-maroon-800 to-saffron-600 p-0.5 shadow-md group-hover:shadow-goldGlow transition-all duration-300 flex-shrink-0">
+            <div class="w-full h-full bg-maroon-900 rounded-[14px] flex items-center justify-center text-gold-400">
+              <!-- Temple Kalash / Tilak Emblem SVG -->
+              <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M24 6C24 6 19 12 19 16C19 18.76 21.24 21 24 21C26.76 21 29 18.76 29 16C29 12 24 6 24 6Z" fill="#D4AF37" fill-opacity="0.25"/>
+                <path d="M16 25H32L30 37H18L16 25Z" />
+                <path d="M13 41H35" stroke-linecap="round"/>
+                <path d="M24 21V25" />
+                <circle cx="24" cy="31" r="2" fill="#D4AF37"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <span class="block font-hindiSerif text-lg sm:text-xl font-bold text-maroon-800 leading-tight group-hover:text-saffron-600 transition">
+              श्री श्री 108 राम जानकी मंदिर
+            </span>
+            <span class="block font-royal text-[10px] sm:text-xs font-bold tracking-[0.14em] text-saffron-700 uppercase">
+              SHREE RAM JANKI MANDIR
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Main Navigation">
+          <a href="#home" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-stone-700 hover:text-maroon-800 hover:bg-amber-100/70 transition">मुख्य पृष्ठ</a>
+          <a href="#about" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-stone-700 hover:text-maroon-800 hover:bg-amber-100/70 transition">मंदिर परिचय</a>
+          <a href="#aarti" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-stone-700 hover:text-maroon-800 hover:bg-amber-100/70 transition">दैनिक आरती</a>
+          
+          <!-- Highlighted 2027 Religious Calendar Tab -->
+          <a href="#calendar-2027" onclick="highlightCalendarSection()" class="px-3.5 py-2 rounded-xl text-sm font-bold bg-gradient-to-r from-maroon-800 to-maroon-700 text-gold-300 border border-gold-500/50 shadow-sm hover:shadow-goldGlow hover:from-saffron-600 hover:to-maroon-800 hover:text-white transition-all flex items-center gap-1.5">
+            <span>🕉️</span>
+            <span>धार्मिक कैलेंडर 2027</span>
+          </a>
+
+          <a href="#gallery" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-stone-700 hover:text-maroon-800 hover:bg-amber-100/70 transition">गैलरी</a>
+          <a href="#donation" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-stone-700 hover:text-maroon-800 hover:bg-amber-100/70 transition">दान एवं सेवा</a>
+          <a href="#contact" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-stone-700 hover:text-maroon-800 hover:bg-amber-100/70 transition">संपर्क</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <a href="#calendar-2027" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-maroon-800 text-gold-300 border border-gold-500/40">
+            कैलेंडर 2027
+          </a>
+          <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-xl text-maroon-800 hover:bg-amber-100 focus:outline-none" aria-label="Toggle Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-t border-gold-500/25 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" class="mobile-nav-item block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-amber-100">मुख्य पृष्ठ (Home)</a>
+      <a href="#about" class="mobile-nav-item block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-amber-100">मंदिर परिचय (About Temple)</a>
+      <a href="#aarti" class="mobile-nav-item block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-amber-100">दैनिक आरती (Daily Aarti)</a>
+      <a href="#calendar-2027" class="mobile-nav-item block px-4 py-3 rounded-xl text-base font-bold bg-maroon-800 text-gold-300">
+        🕉️ धार्मिक कैलेंडर 2027 (Hindu & Bengali Calendar)
+      </a>
+      <a href="#gallery" class="mobile-nav-item block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-amber-100">फोटो गैलरी (Photo Gallery)</a>
+      <a href="#donation" class="mobile-nav-item block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-amber-100">मंदिर सहयोग एवं दान (Donation)</a>
+      <a href="#contact" class="mobile-nav-item block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-amber-100">संपर्क एवं स्थान (Contact & Location)</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       1. HERO SECTION (HOME PAGE)
+  ========================================================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-maroon-900 via-maroon-800 to-[#4E0D12] text-cream-100 py-16 sm:py-24 lg:py-28">
+    <!-- Subtle Parallax Mandala Background -->
+    <div id="hero-parallax-bg" class="absolute inset-0 pointer-events-none flex items-center justify-center opacity-20">
+      <svg class="w-[680px] h-[680px] sm:w-[920px] sm:h-[920px] text-gold-400 animate-mandala-slow" viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="190" stroke="currentColor" stroke-width="1" stroke-dasharray="6 6"/>
+        <circle cx="200" cy="200" r="155" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="200" cy="200" r="115" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+        <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155" stroke="currentColor" stroke-width="1" fill="none"/>
+        <polygon points="70,70 200,135 330,70 265,200 330,330 200,265 70,330 135,200" stroke="currentColor" stroke-width="1" fill="none"/>
+      </svg>
+    </div>
+
+    <!-- Floating Flower Petals Container -->
+    <div id="petal-container" class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Devotional Content -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 text-sm sm:text-base font-hindiSerif mb-5 shadow-sm">
+            <span>🪔</span>
+            <span>॥ जय श्री राम ॥</span>
+            <span>🪔</span>
+          </div>
+
+          <h1 class="font-hindiSerif text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight text-gold-glow">
+            श्री श्री 108 राम जानकी मंदिर
+          </h1>
+          <p class="mt-2 font-royal text-sm sm:text-lg tracking-[0.18em] text-gold-300 uppercase">
+            SHREE RAM JANKI MANDIR
+          </p>
+
+          <p class="mt-5 font-hindiSerif text-xl sm:text-2xl text-amber-200 italic">
+            "श्रद्धा, भक्ति और सेवा का पावन धाम"
+          </p>
+
+          <p class="mt-4 text-base sm:text-lg text-cream-100/90 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            श्री श्री 108 राम जानकी मंदिर में आपका हार्दिक स्वागत है। आइए, प्रभु श्री राम और माता जानकी के पावन दर्शन करें।
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+            <a href="#about" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-saffron-600 to-amber-600 hover:from-saffron-500 hover:to-amber-500 text-white font-semibold shadow-lg hover:shadow-goldGlow transform hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2">
+              <span>🛕</span>
+              <span>मंदिर के बारे में जानें</span>
+            </a>
+
+            <a href="#aarti" class="px-6 py-3.5 rounded-2xl bg-cream-50/10 hover:bg-cream-50/20 text-gold-300 border border-gold-400/50 font-semibold backdrop-blur-sm transform hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2">
+              <span>🪔</span>
+              <span>आरती का समय देखें</span>
+            </a>
+          </div>
+
+          <!-- Quick Status Highlights -->
+          <div class="mt-10 pt-6 border-t border-gold-500/25 grid grid-cols-2 sm:grid-cols-3 gap-4 text-left">
+            <div class="bg-black/20 rounded-2xl p-3.5 border border-gold-500/20">
+              <p class="text-xs text-gold-300 uppercase tracking-wider">प्रातः आरती</p>
+              <p class="mt-0.5 text-sm sm:text-base font-bold text-white">5:30 AM – 7:30 AM</p>
+            </div>
+            <div class="bg-black/20 rounded-2xl p-3.5 border border-gold-500/20">
+              <p class="text-xs text-gold-300 uppercase tracking-wider">संध्या आरती</p>
+              <p class="mt-0.5 text-sm sm:text-base font-bold text-white">6:00 PM – 7:30 PM</p>
+            </div>
+            <div class="col-span-2 sm:col-span-1 bg-black/20 rounded-2xl p-3.5 border border-gold-500/20">
+              <p class="text-xs text-gold-300 uppercase tracking-wider">पंचांग 2027</p>
+              <a href="#calendar-2027" class="mt-0.5 text-sm sm:text-base font-bold text-amber-300 hover:underline flex items-center gap-1">
+                <span>पर्व एवं व्रत सूची</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sacred Arch Frame: Shri Ram Darbar Devotional Artwork -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+            <!-- Outer Golden Temple Arch -->
+            <div class="relative rounded-t-[180px] rounded-b-3xl p-3 bg-gradient-to-b from-gold-400 via-gold-600 to-maroon-900 shadow-2xl">
+              <div class="rounded-t-[170px] rounded-b-2xl overflow-hidden bg-gradient-to-b from-[#3A080C] via-[#5E1117] to-[#2B0609] p-6 sm:p-8 text-center border border-gold-300/40 relative">
+                
+                <!-- Hanging Temple Bells SVG -->
+                <div class="flex justify-between px-6 -mt-4 mb-2 text-gold-400 opacity-90">
+                  <svg class="w-7 h-10" viewBox="0 0 32 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <line x1="16" y1="0" x2="16" y2="12"/>
+                    <path d="M8 32C8 22 11 14 16 14C21 14 24 22 24 32H8Z" fill="#D4AF37" fill-opacity="0.3"/>
+                    <circle cx="16" cy="35" r="2.5" fill="#D4AF37"/>
+                  </svg>
+                  <svg class="w-7 h-10" viewBox="0 0 32 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <line x1="16" y1="0" x2="16" y2="12"/>
+                    <path d="M8 32C8 22 11 14 16 14C21 14 24 22 24 32H8Z" fill="#D4AF37" fill-opacity="0.3"/>
+                    <circle cx="16" cy="35" r="2.5" fill="#D4AF37"/>
+                  </svg>
+                </div>
+
+                <!-- Sacred Devotional Emblem of Shri Ram Darbar (Shri Ram, Mata Sita, Lakshman Ji, Hanuman Ji) -->
+                <div class="relative mx-auto w-56 h-56 sm:w-64 sm:h-64 flex items-center justify-center">
+                  <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-saffron-600/30 via-gold-400/30 to-amber-200/20 blur-xl"></div>
+                  <svg class="relative w-full h-full" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Divine Aura Halo -->
+                    <circle cx="130" cy="122" r="96" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 4"/>
+                    <circle cx="130" cy="122" r="84" fill="url(#divineSun)" fill-opacity="0.22" stroke="#F3E5AB" stroke-width="1"/>
+                    
+                    <!-- Bow (Kodanda) & Arrow Motif -->
+                    <path d="M68 62C42 102 42 156 68 196" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="68" y1="62" x2="68" y2="196" stroke="#F3E5AB" stroke-width="1.2"/>
+                    <line x1="48" y1="129" x2="212" y2="129" stroke="#D4AF37" stroke-width="2"/>
+                    <polygon points="214,129 204,124 204,134" fill="#D4AF37"/>
+
+                    <!-- Sacred Tilak & Crown Symbolism for Shri Ram & Mata Janaki -->
+                    <path d="M116 68C116 58 122 50 130 44C138 50 144 58 144 68" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M124 72V86C124 90 130 93 130 93C130 93 136 90 136 86V72" stroke="#F3E5AB" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="130" y1="74" x2="130" y2="87" stroke="#E05A1E" stroke-width="2.5" stroke-linecap="round"/>
+
+                    <!-- Devotional Calligraphic Center -->
+                    <text x="130" y="122" text-anchor="middle" fill="#F3E5AB" font-size="22" font-family="'Tiro Devanagari Hindi', serif" font-weight="bold">श्री सीताराम</text>
+                    <text x="130" y="148" text-anchor="middle" fill="#D4AF37" font-size="13" font-family="'Tiro Devanagari Hindi', serif">लक्ष्मण • श्री हनुमान</text>
+
+                    <!-- Lotus Pedestal -->
+                    <path d="M90 185C105 170 120 170 130 185C140 170 155 170 170 185C155 198 105 198 90 185Z" fill="#E05A1E" fill-opacity="0.65" stroke="#D4AF37" stroke-width="1.5"/>
+                    <path d="M74 192C96 180 115 182 130 194C145 182 164 180 186 192C165 206 95 206 74 192Z" fill="#D4AF37" fill-opacity="0.35" stroke="#F3E5AB" stroke-width="1.2"/>
+
+                    <defs>
+                      <radialGradient id="divineSun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 122) rotate(90) scale(84)">
+                        <stop stop-color="#FDE68A"/>
+                        <stop offset="1" stop-color="#E05A1E" stop-opacity="0"/>
+                      </radialGradient>
+                    </defs>
+                  </svg>
+                </div>
+
+                <div class="mt-3 pt-3 border-t border-gold-500/30">
+                  <p class="font-hindiSerif text-lg text-gold-300">श्री राम दरबार पावन दर्शन</p>
+                  <p class="text-xs text-amber-100/80 mt-1">प्रभु श्री राम • माता जानकी • श्री लक्ष्मण जी • श्री हनुमान जी</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. ABOUT TEMPLE (मंदिर परिचय)
+  ========================================================== -->
+  <section id="about" class="reveal-section py-16 sm:py-24 bg-temple-pattern relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-maroon-800/10 text-maroon-800 font-hindiSerif text-sm font-semibold">
+          ॥ श्री सीतारामचन्द्राभ्यां नमः ॥
+        </span>
+        <h2 class="mt-3 font-hindiSerif text-3xl sm:text-4xl font-bold text-maroon-800">
+          मंदिर परिचय एवं आध्यात्मिक महत्व
+        </h2>
+        <p class="mt-1 font-royal text-xs sm:text-sm tracking-[0.18em] text-saffron-700 uppercase font-semibold">
+          About Shree Shree 108 Ram Janki Mandir
+        </p>
+        <div class="mt-4 flex items-center justify-center gap-3">
+          <span class="h-px w-16 bg-gold-500"></span>
+          <span class="text-gold-600 text-lg">❖</span>
+          <span class="h-px w-16 bg-gold-500"></span>
+        </div>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Main Introduction & Values -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-9 shadow-divine border border-gold-500/30">
+          <h3 class="font-hindiSerif text-2xl font-bold text-maroon-800">
+            श्रद्धा, सनातन संस्कृति और जनसेवा का केंद्र
+          </h3>
+          <p class="mt-4 text-stone-700 leading-relaxed">
+            <strong>श्री श्री 108 राम जानकी मंदिर</strong> (विद्यापति नगर, जालपुरा, ग्रेटर नोएडा) भगवान श्री राम, माता जानकी, श्री लक्ष्मण जी एवं परम भक्त श्री हनुमान जी की आराधना का एक शांत, पवित्र एवं भक्तिमय आध्यात्मिक केंद्र है। यह मंदिर क्षेत्र के श्रद्धालुओं को नित्य दर्शन, सत्संग, आरती और सनातन धर्म के मूल्यों से जुड़ने का पावन अवसर प्रदान करता है।
+          </p>
+          <p class="mt-3 text-stone-700 leading-relaxed">
+            यहाँ मर्यादा पुरुषोत्तम प्रभु श्री राम के आदर्शों—सत्य, करुणा, मर्यादा, सेवा और सामाजिक समरसता—को जीवन में उतारने की प्रेरणा दी जाती है।
+          </p>
+
+          <!-- Religious Activities Grid -->
+          <div class="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-2xl bg-cream-100 border border-gold-500/25">
+              <div class="text-2xl mb-1.5">🪔</div>
+              <h4 class="font-hindiSerif font-bold text-maroon-800 text-lg">नित्य प्रातः एवं संध्या आरती</h4>
+              <p class="text-sm text-stone-600 mt-1">प्रतिदिन विधि-विधान से मंगला एवं संध्या आरती तथा प्रभु का श्रृंगार दर्शन।</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-cream-100 border border-gold-500/25">
+              <div class="text-2xl mb-1.5">📖</div>
+              <h4 class="font-hindiSerif font-bold text-maroon-800 text-lg">रामायण पाठ एवं सुंदरकांड</h4>
+              <p class="text-sm text-stone-600 mt-1">मंगलवार, शनिवार एवं पावन पर्वों पर श्री रामचरितमानस पाठ और भजन-कीर्तन।</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-cream-100 border border-gold-500/25">
+              <div class="text-2xl mb-1.5">🌺</div>
+              <h4 class="font-hindiSerif font-bold text-maroon-800 text-lg">प्रमुख पर्व एवं उत्सव</h4>
+              <p class="text-sm text-stone-600 mt-1">श्री राम नवमी, हनुमान जन्मोत्सव, विवाह पंचमी, नवरात्रि एवं दीपावली का भव्य आयोजन।</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-cream-100 border border-gold-500/25">
+              <div class="text-2xl mb-1.5">🍲</div>
+              <h4 class="font-hindiSerif font-bold text-maroon-800 text-lg">अन्नदान एवं जनसेवा</h4>
+              <p class="text-sm text-stone-600 mt-1">भक्तों के सहयोग से समय-समय पर प्रसाद वितरण, भंडारा एवं सामाजिक सेवा कार्य।</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editable Temple History & Trust Details (No Invented Facts) -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-gradient-to-br from-maroon-800 to-maroon-900 text-cream-100 rounded-3xl p-6 sm:p-8 shadow-divine border border-gold-500/40">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-semibold border border-gold-400/30">
+                संपादनीय अनुभाग • Editable Section
+              </span>
+              <span class="text-gold-400 text-lg">📜</span>
+            </div>
+            <h3 class="font-hindiSerif text-2xl font-bold text-gold-300">
+              मंदिर का इतिहास एवं स्थापना
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-amber-100/90 leading-relaxed">
+              [मंदिर समिति द्वारा प्रमाणित स्थापना वर्ष, प्राण-प्रतिष्ठा विवरण एवं ऐतिहासिक जानकारी यहाँ जोड़ी जाएगी।]
+            </p>
+            <div class="mt-5 p-4 rounded-2xl bg-black/25 border border-dashed border-gold-400/40 text-xs sm:text-sm text-amber-200/90 space-y-2">
+              <p><strong>• स्थापना विवरण:</strong> [अद्यतन लंबित / To be updated by Temple Committee]</p>
+              <p><strong>• मुख्य पुजारी / प्रबंध समिति:</strong> [अद्यतन लंबित / Editable in CMS]</p>
+              <p><strong>• स्थान:</strong> C-Block, Vidyapati Shiv Sakti, Vidyapati Nagar, Jalpura, Greater Noida</p>
+            </div>
+          </div>
+
+          <!-- Spiritual Values Card -->
+          <div class="bg-white rounded-3xl p-6 shadow-divine border border-gold-500/30">
+            <h4 class="font-hindiSerif text-xl font-bold text-maroon-800 flex items-center gap-2">
+              <span>🕉️</span>
+              <span>हमारी आध्यात्मिक प्रेरणा</span>
+            </h4>
+            <blockquote class="mt-3 pl-4 border-l-4 border-saffron-600 font-hindiSerif text-lg text-stone-700 italic">
+              "मंगल भवन अमंगल हारी। द्रवहु सुदसरथ अजर बिहारी॥"
+            </blockquote>
+            <p class="mt-2 text-xs text-stone-500">
+              — गोस्वामी तुलसीदास कृत श्री रामचरितमानस
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. DAILY AARTI TIMINGS (दैनिक आरती समय)
+  ========================================================== -->
+  <section id="aarti" class="reveal-section py-16 sm:py-24 bg-gradient-to-b from-cream-200/70 via-cream-100 to-cream-200/70 border-y border-gold-500/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-saffron-600/15 text-saffron-700 font-hindiSerif text-sm font-semibold">
+          नित्य दर्शन एवं आरती क्रम
+        </span>
+        <h2 class="mt-3 font-hindiSerif text-3xl sm:text-4xl font-bold text-maroon-800">
+          दैनिक आरती समय सारणी
+        </h2>
+        <p class="mt-1 font-royal text-xs sm:text-sm tracking-[0.18em] text-saffron-700 uppercase font-semibold">
+          Daily Aarti Timings • Jalpura, Greater Noida
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <!-- Morning Aarti Card (Sunrise Theme) -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/90 p-7 sm:p-9 shadow-divine border-2 border-gold-500/40 group hover:-translate-y-1 transition-all duration-300">
+          <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-amber-300/30 blur-2xl"></div>
+          
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 text-amber-900 text-xs font-bold">
+                🌅 सूर्योदय बेला • Morning
+              </span>
+              <h3 class="mt-3 font-hindiSerif text-2xl sm:text-3xl font-bold text-maroon-800">
+                प्रातः आरती (Morning Aarti)
+              </h3>
+            </div>
+
+            <!-- Animated Diya SVG -->
+            <div class="w-16 h-16 flex-shrink-0 flex items-center justify-center">
+              <svg class="w-16 h-16" viewBox="0 0 80 80" fill="none">
+                <circle class="diya-halo" cx="40" cy="26" r="18" fill="#F59E0B" fill-opacity="0.28"/>
+                <path class="diya-flame" d="M40 12C40 12 31 24 31 31C31 36 35 39 40 39C45 39 49 36 49 31C49 24 40 12 40 12Z" fill="url(#flameGrad1)"/>
+                <path class="diya-flame" d="M40 20C40 20 36 27 36 31C36 33.5 37.8 35 40 35C42.2 35 44 33.5 44 31C44 27 40 20 40 20Z" fill="#FEF08A"/>
+                <path d="M16 44C18 56 28 62 40 62C52 62 62 56 64 44H16Z" fill="#881B22" stroke="#D4AF37" stroke-width="2"/>
+                <ellipse cx="40" cy="44" rx="24" ry="5" fill="#B45309" stroke="#D4AF37" stroke-width="1.5"/>
+                <defs>
+                  <linearGradient id="flameGrad1" x1="40" y1="12" x2="40" y2="39" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FDE047"/>
+                    <stop offset="0.6" stop-color="#F97316"/>
+                    <stop offset="1" stop-color="#DC2626"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="mt-6 p-4 rounded-2xl bg-white/85 border border-gold-500/30 text-center">
+            <p class="text-xs uppercase tracking-widest text-stone-500 font-semibold">प्रातः कालीन आरती समय</p>
+            <p class="mt-1 text-2xl sm:text-3xl font-extrabold text-saffron-700 tracking-tight">
+              5:30 AM – 7:30 AM
+            </p>
+          </div>
+
+          <p class="mt-4 text-sm text-stone-700 leading-relaxed">
+            प्रातः बेला में प्रभु श्री राम एवं माता जानकी के मंगला दर्शन, अभिषेक, श्रृंगार एवं मधुर शंख-घंटा ध्वनि के साथ प्रातः आरती संपन्न होती है।
+          </p>
+        </div>
+
+        <!-- Evening Aarti Card (Sunset / Twilight Theme) -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-maroon-900 via-maroon-800 to-[#4E0D12] text-cream-100 p-7 sm:p-9 shadow-divine border-2 border-gold-500/50 group hover:-translate-y-1 transition-all duration-300">
+          <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-saffron-500/20 blur-2xl"></div>
+
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-bold border border-gold-400/30">
+                🌇 संध्या बेला • Evening
+              </span>
+              <h3 class="mt-3 font-hindiSerif text-2xl sm:text-3xl font-bold text-white">
+                संध्या आरती (Evening Aarti)
+              </h3>
+            </div>
+
+            <!-- Animated Diya SVG -->
+            <div class="w-16 h-16 flex-shrink-0 flex items-center justify-center">
+              <svg class="w-16 h-16" viewBox="0 0 80 80" fill="none">
+                <circle class="diya-halo" cx="40" cy="26" r="20" fill="#FBBF24" fill-opacity="0.35"/>
+                <path class="diya-flame" d="M40 12C40 12 31 24 31 31C31 36 35 39 40 39C45 39 49 36 49 31C49 24 40 12 40 12Z" fill="url(#flameGrad2)"/>
+                <path class="diya-flame" d="M40 20C40 20 36 27 36 31C36 33.5 37.8 35 40 35C42.2 35 44 33.5 44 31C44 27 40 20 40 20Z" fill="#FEF9C3"/>
+                <path d="M16 44C18 56 28 62 40 62C52 62 62 56 64 44H16Z" fill="#D4AF37" stroke="#FDE68A" stroke-width="1.5"/>
+                <ellipse cx="40" cy="44" rx="24" ry="5" fill="#92400E" stroke="#FDE68A" stroke-width="1.5"/>
+                <defs>
+                  <linearGradient id="flameGrad2" x1="40" y1="12" x2="40" y2="39" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FEF08A"/>
+                    <stop offset="0.6" stop-color="#FB923C"/>
+                    <stop offset="1" stop-color="#EA580C"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="mt-6 p-4 rounded-2xl bg-black/30 border border-gold-400/40 text-center">
+            <p class="text-xs uppercase tracking-widest text-gold-300 font-semibold">संध्या कालीन आरती समय</p>
+            <p class="mt-1 text-2xl sm:text-3xl font-extrabold text-gold-300 tracking-tight">
+              6:00 PM – 7:30 PM
+            </p>
+          </div>
+
+          <p class="mt-4 text-sm text-amber-100/90 leading-relaxed">
+            गोधूलि बेला में दीप प्रज्वलन, श्री हनुमान चालीसा पाठ, संकीर्तन एवं भव्य संध्या आरती में समस्त श्रद्धालु सादर आमंत्रित हैं।
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. 2027 HINDU & BENGALI FESTIVAL CALENDAR (MAJOR FEATURE)
+  ========================================================== -->
+  <section id="calendar-2027" class="reveal-section py-16 sm:py-24 bg-temple-pattern relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-4xl mx-auto">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-maroon-800 text-gold-300 font-hindiSerif text-sm font-semibold shadow-sm">
+          <span>🕉️</span>
+          <span>श्री श्री 108 राम जानकी मंदिर • विशेष पंचांग 2027</span>
+        </span>
+        <h2 class="mt-4 font-hindiSerif text-3xl sm:text-5xl font-bold text-maroon-800">
+          धार्मिक कैलेंडर 2027
+        </h2>
+        <p class="mt-2 font-royal text-sm sm:text-lg tracking-[0.14em] text-saffron-700 uppercase font-bold">
+          2027 Hindu &amp; Bengali Festival, Vrat &amp; Eclipse Calendar
+        </p>
+        <p class="mt-3 text-sm sm:text-base text-stone-600">
+          जालपुरा, ग्रेटर नोएडा (उत्तर प्रदेश) के लिए वर्ष 2027 के प्रमुख हिंदू पर्व, बंगाली उत्सव, एकादशी, प्रदोष, पूर्णिमा, अमावस्या एवं ग्रहण विवरण।
+        </p>
+      </div>
+
+      <!-- Featured / Upcoming 2027 Highlights Strip -->
+      <div class="mt-10 bg-white rounded-3xl p-5 sm:p-6 shadow-divine border border-gold-500/35">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="font-hindiSerif text-lg sm:text-xl font-bold text-maroon-800 flex items-center gap-2">
+            <span>✨</span>
+            <span>वर्ष 2027 के प्रमुख पावन पर्व (Featured 2027 Festivals)</span>
+          </h3>
+          <span class="text-xs text-stone-500">किसी भी पर्व पर क्लिक कर विस्तृत विवरण देखें</span>
+        </div>
+        <div id="featured-festivals-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- Interactive Controls: Search, Category Filters & View Switcher -->
+      <div class="mt-8 bg-white rounded-3xl p-5 sm:p-7 shadow-divine border border-gold-500/35">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+          <!-- Search Bar -->
+          <div class="lg:col-span-5 relative">
+            <label for="festival-search" class="sr-only">पर्व या व्रत खोजें</label>
+            <input
+              id="festival-search"
+              type="text"
+              placeholder="पर्व खोजें (उदा: Ram Navami, Durga Puja, एकादशी, ग्रहण)..."
+              class="w-full pl-11 pr-4 py-3 rounded-2xl bg-cream-100 border border-gold-500/40 text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-saffron-600 text-sm"
+            />
+            <span class="absolute left-4 top-3.5 text-stone-400">🔍</span>
+          </div>
+
+          <!-- View Toggle: Monthly Grid vs Complete 2027 List vs Eclipses -->
+          <div class="lg:col-span-7 flex flex-wrap items-center justify-start lg:justify-end gap-2">
+            <button id="view-grid-btn" onclick="setCalendarView('grid')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-maroon-800 text-gold-300 shadow-sm transition">
+              📅 मासिक कैलेंडर (Month Grid)
+            </button>
+            <button id="view-list-btn" onclick="setCalendarView('list')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cream-100 text-stone-700 hover:bg-amber-100 border border-gold-500/30 transition">
+              📜 संपूर्ण 2027 सूची (All 12 Months)
+            </button>
+            <button id="view-eclipse-btn" onclick="setCalendarView('eclipse')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cream-100 text-stone-700 hover:bg-amber-100 border border-gold-500/30 transition">
+              🌑 ग्रहण विवरण 2027 (Eclipses IST)
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="mt-5 pt-4 border-t border-gold-500/20 flex flex-wrap items-center gap-2" id="category-filters">
+          <button data-filter="all" class="filter-pill active px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-saffron-600 text-white shadow-sm transition">
+            सभी पर्व एवं व्रत (All)
+          </button>
+          <button data-filter="hindu" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-maroon-800 border border-gold-500/30 hover:bg-amber-100 transition">
+            🚩 हिंदू पर्व (Hindu Festivals)
+          </button>
+          <button data-filter="bengali" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-maroon-800 border border-gold-500/30 hover:bg-amber-100 transition">
+            🌺 बंगाली पर्व (Bengali Festivals)
+          </button>
+          <button data-filter="vrat" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-maroon-800 border border-gold-500/30 hover:bg-amber-100 transition">
+            🙏 एकादशी एवं व्रत (Ekadashi &amp; Vrats)
+          </button>
+          <button data-filter="lunar" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-maroon-800 border border-gold-500/30 hover:bg-amber-100 transition">
+            🌕 पूर्णिमा / अमावस्या
+          </button>
+          <button data-filter="eclipse" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-maroon-800 border border-gold-500/30 hover:bg-amber-100 transition">
+            🌑 ग्रहण 2027 (Eclipses)
+          </button>
+        </div>
+      </div>
+
+      <!-- =====================================================
+           VIEW A: MONTHLY INTERACTIVE CALENDAR GRID (JAN–DEC 2027)
+      ====================================================== -->
+      <div id="calendar-grid-container" class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Left 8 Columns: 12-Month Calendar Grid -->
+        <div class="lg:col-span-8 bg-white rounded-3xl p-5 sm:p-7 shadow-divine border border-gold-500/35">
+          <!-- Month Selector Header -->
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-gold-500/25">
+            <button onclick="changeMonth(-1)" class="p-2.5 rounded-xl bg-cream-100 hover:bg-amber-100 text-maroon-800 border border-gold-500/30 font-bold transition" aria-label="Previous Month">
+              ← पिछला माह
+            </button>
+
+            <div class="text-center">
+              <h3 id="current-month-title" class="font-hindiSerif text-2xl sm:text-3xl font-bold text-maroon-800">
+                जनवरी 2027 • January 2027
+              </h3>
+              <p id="current-month-hindu" class="text-xs sm:text-sm text-saffron-700 font-medium mt-0.5">
+                पौष – माघ विक्रम संवत 2083
+              </p>
+            </div>
+
+            <button onclick="changeMonth(1)" class="p-2.5 rounded-xl bg-cream-100 hover:bg-amber-100 text-maroon-800 border border-gold-500/30 font-bold transition" aria-label="Next Month">
+              अगला माह →
+            </button>
+          </div>
+
+          <!-- Quick Month Jump Pills (Jan - Dec 2027) -->
+          <div id="month-pills" class="mt-4 flex flex-wrap gap-1.5 justify-center">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Weekday Headers -->
+          <div class="mt-6 grid grid-cols-7 gap-1 sm:gap-2 text-center text-xs sm:text-sm font-bold text-maroon-800 bg-cream-100 py-2.5 rounded-xl border border-gold-500/20">
+            <div class="text-red-700">रवि<span class="hidden sm:inline"> / Sun</span></div>
+            <div>सोम<span class="hidden sm:inline"> / Mon</span></div>
+            <div>मंगल<span class="hidden sm:inline"> / Tue</span></div>
+            <div>बुध<span class="hidden sm:inline"> / Wed</span></div>
+            <div>गुरु<span class="hidden sm:inline"> / Thu</span></div>
+            <div>शुक्र<span class="hidden sm:inline"> / Fri</span></div>
+            <div>शनि<span class="hidden sm:inline"> / Sat</span></div>
+          </div>
+
+          <!-- Calendar Days Matrix -->
+          <div id="calendar-days-grid" class="mt-2 grid grid-cols-7 gap-1 sm:gap-2 calendar-animate">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Legend -->
+          <div class="mt-5 pt-4 border-t border-gold-500/20 flex flex-wrap items-center gap-4 text-xs text-stone-600">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-saffron-600"></span> हिंदू पर्व</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-600"></span> बंगाली पर्व</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> एकादशी / व्रत</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span> पूर्णिमा / अमावस्या</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span> ग्रहण 2027</span>
+          </div>
+        </div>
+
+        <!-- Right 4 Columns: Selected Month Festivals & Panchang Details -->
+        <div class="lg:col-span-4 space-y-6">
+          <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-divine border border-gold-500/35">
+            <div class="flex items-center justify-between border-b border-gold-500/25 pb-3">
+              <h4 id="month-sidebar-heading" class="font-hindiSerif text-xl font-bold text-maroon-800">
+                इस माह के पर्व एवं व्रत
+              </h4>
+              <span id="month-event-count" class="px-2.5 py-0.5 rounded-full bg-amber-100 text-maroon-800 text-xs font-bold">
+                0 पर्व
+              </span>
+            </div>
+
+            <div id="month-events-list" class="mt-4 space-y-3 max-h-[540px] overflow-y-auto pr-1">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Panchang Accuracy & Verification Notice -->
+          <div class="bg-amber-50 rounded-2xl p-4 border border-amber-300/70 text-xs text-stone-700 leading-relaxed">
+            <p class="font-bold text-maroon-800 flex items-center gap-1.5">
+              <span>ℹ️</span>
+              <span>पंचांग एवं मुहूर्त सूचना (Jalpura, Greater Noida)</span>
+            </p>
+            <p class="mt-1.5">
+              सभी पर्वों की तिथियाँ प्रमाणित दृश्य पंचांग एवं बंगाली पंजिका 2027 पर आधारित हैं। स्थानीय सूर्योदय के अनुसार सटीक तिथि आरंभ/समाप्ति एवं पूजा मुहूर्त के सूक्ष्म समय मंदिर के मुख्य पुजारी द्वारा सत्यापन उपरांत अद्यतन किए जाते हैं।
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================================
+           VIEW B: COMPLETE 12-MONTH LIST VIEW (SEARCHABLE)
+      ====================================================== -->
+      <div id="calendar-list-container" class="hidden mt-8 bg-white rounded-3xl p-5 sm:p-8 shadow-divine border border-gold-500/35">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-gold-500/25">
+          <div>
+            <h3 class="font-hindiSerif text-2xl font-bold text-maroon-800">
+              संपूर्ण वर्ष 2027 पर्व, व्रत एवं पंचांग सूची
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600">जनवरी 2027 से दिसंबर 2027 तक सभी हिंदू एवं बंगाली उत्सव</p>
+          </div>
+          <span id="total-filtered-count" class="px-3.5 py-1.5 rounded-full bg-maroon-800 text-gold-300 text-xs font-bold">
+            कुल पर्व
+          </span>
+        </div>
+        <div id="full-year-list" class="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- =====================================================
+           VIEW C: 2027 SOLAR & LUNAR ECLIPSES (ग्रहण विवरण IST)
+      ====================================================== -->
+      <div id="calendar-eclipse-container" class="hidden mt-8 bg-gradient-to-br from-slate-900 via-maroon-950 to-slate-900 text-cream-100 rounded-3xl p-6 sm:p-9 shadow-2xl border border-gold-500/40">
+        <div class="max-w-3xl">
+          <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-bold border border-gold-400/30">
+            खगोलीय एवं पंचांग विवरण • IST (Indian Standard Time)
+          </span>
+          <h3 class="mt-3 font-hindiSerif text-2xl sm:text-3xl font-bold text-white">
+            वर्ष 2027 के सूर्य एवं चंद्र ग्रहण (2027 Solar &amp; Lunar Eclipses)
+          </h3>
+          <p class="mt-2 text-sm text-amber-100/85">
+            जालपुरा, ग्रेटर नोएडा (28.5426° N, 77.4291° E) के संदर्भ में वर्ष 2027 में घटित होने वाले प्रमुख ग्रहणों की जानकारी एवं दृश्यता स्थिति:
+          </p>
+        </div>
+
+        <div id="eclipse-cards-grid" class="mt-7 grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="mt-6 p-4 rounded-2xl bg-white/5 border border-gold-400/25 text-xs text-amber-200/85">
+          <strong>विशेष नोट:</strong> उपच्छाया चंद्र ग्रहण (Penumbral Lunar Eclipse) तथा भारत में अदृश्य ग्रहणों में शास्त्रीय सूतक काल मान्य नहीं होता। स्थानीय स्पर्श, मध्य एवं मोक्ष काल के सूक्ष्म मिनटों हेतु पंचांग सत्यापन लंबित (Pending Local Panchang Verification) दर्शाया गया है ताकि किसी भी प्रकार की त्रुटि न हो।
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. PHOTO GALLERY (फोटो गैलरी)
+  ========================================================== -->
+  <section id="gallery" class="reveal-section py-16 sm:py-24 bg-cream-50 border-t border-gold-500/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-maroon-800/10 text-maroon-800 font-hindiSerif text-sm font-semibold">
+          पावन झलकियाँ
+        </span>
+        <h2 class="mt-3 font-hindiSerif text-3xl sm:text-4xl font-bold text-maroon-800">
+          मंदिर फोटो गैलरी
+        </h2>
+        <p class="mt-1 font-royal text-xs sm:text-sm tracking-[0.18em] text-saffron-700 uppercase font-semibold">
+          Sacred Gallery • Darshan, Aarti &amp; Celebrations
+        </p>
+      </div>
+
+      <!-- Gallery Filter Buttons -->
+      <div class="mt-8 flex flex-wrap justify-center gap-2">
+        <button onclick="filterGallery('all')" class="gal-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-maroon-800 text-gold-300 transition">
+          सभी चित्र (All)
+        </button>
+        <button onclick="filterGallery('deities')" class="gal-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-stone-700 border border-gold-500/30 hover:bg-amber-100 transition">
+          श्री राम एवं माता जानकी
+        </button>
+        <button onclick="filterGallery('temple')" class="gal-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-stone-700 border border-gold-500/30 hover:bg-amber-100 transition">
+          मंदिर परिसर
+        </button>
+        <button onclick="filterGallery('aarti')" class="gal-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-stone-700 border border-gold-500/30 hover:bg-amber-100 transition">
+          आरती एवं अनुष्ठान
+        </button>
+        <button onclick="filterGallery('festivals')" class="gal-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-100 text-stone-700 border border-gold-500/30 hover:bg-amber-100 transition">
+          पर्व एवं उत्सव
+        </button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated cleanly via JS array for effortless future photo replacement -->
+      </div>
+
+      <p class="mt-6 text-center text-xs text-stone-500">
+        नोट: मंदिर समिति द्वारा वास्तविक छायाचित्र (Real Temple Photographs) जोड़ने हेतु गैलरी अनुभाग पूर्णतः संपादनीय (Easy-to-update) है।
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. DONATION SECTION (मंदिर सहयोग एवं दान)
+  ========================================================== -->
+  <section id="donation" class="reveal-section py-16 sm:py-24 bg-gradient-to-b from-maroon-900 via-maroon-800 to-maroon-900 text-cream-100 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-block px-4 py-1 rounded-full bg-gold-500/20 text-gold-300 font-hindiSerif text-sm font-semibold border border-gold-400/30">
+          ॥ दानं परमं तपः ॥
+        </span>
+        <h2 class="mt-3 font-hindiSerif text-3xl sm:text-4xl font-bold text-white text-gold-glow">
+          मंदिर सेवा एवं सहयोग (Donation)
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-amber-100/90 leading-relaxed">
+          श्री श्री 108 राम जानकी मंदिर के नित्य भोग, आरती व्यवस्था, मंदिर रखरखाव, पर्व आयोजन तथा अन्नदान सेवा में आपका स्वैच्छिक सहयोग सादर आमंत्रित है।
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Seva Categories -->
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="rounded-3xl bg-white/10 backdrop-blur-sm p-6 border border-gold-400/30">
+            <div class="text-3xl mb-2">🪔</div>
+            <h3 class="font-hindiSerif text-xl font-bold text-gold-300">नित्य आरती एवं श्रृंगार सेवा</h3>
+            <p class="mt-2 text-sm text-amber-100/85">प्रभु श्री राम और माता जानकी के दैनिक पुष्प श्रृंगार, दीप एवं भोग व्यवस्था हेतु सहयोग।</p>
+          </div>
+          <div class="rounded-3xl bg-white/10 backdrop-blur-sm p-6 border border-gold-400/30">
+            <div class="text-3xl mb-2">🍲</div>
+            <h3 class="font-hindiSerif text-xl font-bold text-gold-300">अन्नदान एवं भंडारा सेवा</h3>
+            <p class="mt-2 text-sm text-amber-100/85">पर्वों एवं विशेष अवसरों पर श्रद्धालुओं हेतु प्रसाद वितरण एवं अन्नदान महायज्ञ।</p>
+          </div>
+          <div class="rounded-3xl bg-white/10 backdrop-blur-sm p-6 border border-gold-400/30">
+            <div class="text-3xl mb-2">🛕</div>
+            <h3 class="font-hindiSerif text-xl font-bold text-gold-300">मंदिर निर्माण एवं रखरखाव</h3>
+            <p class="mt-2 text-sm text-amber-100/85">मंदिर परिसर के सौंदर्यीकरण, स्वच्छता एवं श्रद्धालु सुविधाओं के विस्तार हेतु।</p>
+          </div>
+          <div class="rounded-3xl bg-white/10 backdrop-blur-sm p-6 border border-gold-400/30">
+            <div class="text-3xl mb-2">🎊</div>
+            <h3 class="font-hindiSerif text-xl font-bold text-gold-300">उत्सव एवं कीर्तन सहयोग</h3>
+            <p class="mt-2 text-sm text-amber-100/85">श्री राम नवमी, जन्माष्टमी, नवरात्रि एवं अखंड रामायण पाठ के आयोजन हेतु।</p>
+          </div>
+        </div>
+
+        <!-- Editable Official Payment Details Card (Zero Fake UPI/Bank Numbers) -->
+        <div class="lg:col-span-6 rounded-3xl bg-cream-50 text-stone-800 p-7 sm:p-9 shadow-2xl border-2 border-gold-500 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-maroon-800 text-xs font-bold">
+                संपादनीय भुगतान विवरण • Editable Payment Block
+              </span>
+              <span class="text-maroon-800 font-bold text-sm">shreeramjanki.org</span>
+            </div>
+
+            <h3 class="mt-4 font-hindiSerif text-2xl font-bold text-maroon-800">
+              आधिकारिक दान माध्यम (Official Contribution Details)
+            </h3>
+            <p class="mt-2 text-sm text-stone-600">
+              पारदर्शिता एवं सुरक्षा की दृष्टि से मंदिर समिति द्वारा प्रमाणित बैंक खाता एवं UPI विवरण नीचे अद्यतन किया जाएगा:
+            </p>
+
+            <!-- Editable Placeholder Box -->
+            <div class="mt-5 p-5 rounded-2xl bg-cream-100 border-2 border-dashed border-gold-600/60 space-y-3 text-sm">
+              <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-2 border-b border-gold-500/20">
+                <span class="font-semibold text-stone-600">खाता धारक (Account Name):</span>
+                <span class="font-bold text-maroon-800">SHREE SHREE 108 RAM JANKI MANDIR [संपादनीय]</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-2 border-b border-gold-500/20">
+                <span class="font-semibold text-stone-600">बैंक एवं खाता संख्या (Bank &amp; A/C No.):</span>
+                <span class="font-medium text-amber-800">[मंदिर समिति द्वारा जोड़ा जाएगा / Pending Verification]</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-2 border-b border-gold-500/20">
+                <span class="font-semibold text-stone-600">IFSC कोड (IFSC Code):</span>
+                <span class="font-medium text-amber-800">[संपादनीय / Editable]</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between gap-1">
+                <span class="font-semibold text-stone-600">आधिकारिक UPI ID / QR:</span>
+                <span class="font-medium text-amber-800">[आधिकारिक UPI सत्यापन लंबित]</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-gold-500/25 flex flex-wrap items-center justify-between gap-3">
+            <p class="text-xs text-stone-600">
+              दान रसीद एवं प्रत्यक्ष सहयोग हेतु संपर्क करें:
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <a href="tel:+919582907102" class="px-4 py-2.5 rounded-xl bg-maroon-800 hover:bg-saffron-600 text-white text-xs sm:text-sm font-bold transition">
+                📞 +91 9582907102
+              </a>
+              <a href="mailto:yokiwas69@gmail.com?subject=Temple%20Seva%20%26%20Donation%20Inquiry" class="px-4 py-2.5 rounded-xl bg-cream-200 hover:bg-amber-200 text-maroon-900 text-xs sm:text-sm font-bold transition">
+                ✉️ ईमेल करें
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. CONTACT AND LOCATION (संपर्क एवं स्थान)
+  ========================================================== -->
+  <section id="contact" class="reveal-section py-16 sm:py-24 bg-temple-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-saffron-600/15 text-saffron-700 font-hindiSerif text-sm font-semibold">
+          दर्शन मार्ग एवं संपर्क सूत्र
+        </span>
+        <h2 class="mt-3 font-hindiSerif text-3xl sm:text-4xl font-bold text-maroon-800">
+          संपर्क एवं मंदिर स्थान
+        </h2>
+        <p class="mt-1 font-royal text-xs sm:text-sm tracking-[0.18em] text-saffron-700 uppercase font-semibold">
+          Contact &amp; Location • Greater Noida
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Contact Details Card -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 shadow-divine border border-gold-500/35 flex flex-col justify-between">
+          <div>
+            <h3 class="font-hindiSerif text-2xl font-bold text-maroon-800">
+              श्री श्री 108 राम जानकी मंदिर
+            </h3>
+            <p class="text-xs font-royal tracking-wider text-saffron-700 font-bold uppercase mt-0.5">
+              SHREE RAM JANKI MANDIR (shreeramjanki.org)
+            </p>
+
+            <div class="mt-6 space-y-5">
+              <!-- Address -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-amber-100 text-maroon-800 flex items-center justify-center flex-shrink-0 text-lg">
+                  📍
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-stone-500">मंदिर पता (Address)</p>
+                  <p class="mt-1 text-sm sm:text-base text-stone-800 font-medium leading-relaxed">
+                    C-Block, Vidyapati Shiv Sakti, Vidyapati Nagar, Jalpura, Greater Noida, Uttar Pradesh 201318, India.
+                  </p>
+                  <p class="mt-1 text-xs text-stone-500">
+                    GPS: 28.5426241, 77.4291240
+                  </p>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-amber-100 text-maroon-800 flex items-center justify-center flex-shrink-0 text-lg">
+                  📞
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-stone-500">दूरभाष (Phone)</p>
+                  <a href="tel:+919582907102" class="mt-1 block text-base sm:text-lg font-bold text-maroon-800 hover:text-saffron-600 transition">
+                    +91 9582907102
+                  </a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-amber-100 text-maroon-800 flex items-center justify-center flex-shrink-0 text-lg">
+                  ✉️
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-stone-500">ईमेल (Email)</p>
+                  <a href="mailto:yokiwas69@gmail.com" class="mt-1 block text-sm sm:text-base font-semibold text-maroon-800 hover:text-saffron-600 transition break-all">
+                    yokiwas69@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prominent GET DIRECTIONS Button -->
+          <div class="mt-8 pt-6 border-t border-gold-500/25 space-y-3">
+            <a
+              href="https://maps.app.goo.gl/Y54yeFnH21cLeiBy9?g_st=ac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-saffron-600 via-saffron-600 to-maroon-800 hover:from-saffron-500 hover:to-maroon-700 text-white font-bold text-center shadow-lg hover:shadow-goldGlow transform hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5"
+            >
+              <span class="text-lg">🧭</span>
+              <span>GET DIRECTIONS • दिशा-निर्देश प्राप्त करें</span>
+            </a>
+
+            <button
+              type="button"
+              onclick="copyTempleAddress()"
+              class="w-full py-2.5 px-4 rounded-xl bg-cream-100 hover:bg-amber-100 text-maroon-800 border border-gold-500/35 text-xs sm:text-sm font-semibold transition"
+            >
+              📋 पता कॉपी करें (Copy Address)
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Interactive Embedded Google Map -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-3 shadow-divine border border-gold-500/35 flex flex-col">
+          <div class="relative w-full h-[380px] sm:h-[460px] rounded-2xl overflow-hidden bg-cream-200">
+            <iframe
+              title="Shree Shree 108 Ram Janki Mandir Location Map - Jalpura, Greater Noida"
+              src="https://maps.google.com/maps?q=28.5426241,77.4291240&hl=hi&z=16&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="px-3 pt-3 pb-1 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-600">
+            <span>📍 श्री श्री 108 राम जानकी मंदिर, जालपुरा, ग्रेटर नोएडा</span>
+            <a href="https://maps.app.goo.gl/Y54yeFnH21cLeiBy9?g_st=ac" target="_blank" rel="noopener noreferrer" class="font-bold text-saffron-700 hover:underline">
+              Google Maps ऐप में खोलें ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. FOOTER
+  ========================================================== -->
+  <footer class="bg-maroon-900 text-cream-100 border-t-4 border-gold-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        
+        <!-- Brand Column -->
+        <div class="lg:col-span-5">
+          <p class="font-hindiSerif text-2xl sm:text-3xl font-bold text-gold-300">
+            श्री श्री 108 राम जानकी मंदिर
+          </p>
+          <p class="font-royal text-xs sm:text-sm tracking-[0.18em] text-amber-200 uppercase mt-1">
+            SHREE RAM JANKI MANDIR
+          </p>
+          <p class="mt-4 font-hindiSerif text-xl text-white">
+            जय श्री राम 🙏
+          </p>
+          <p class="mt-3 text-sm text-amber-100/80 leading-relaxed max-w-md">
+            श्रद्धा, भक्ति और सेवा का पावन धाम। प्रभु श्री राम एवं माता जानकी की कृपा समस्त भक्तजनों पर सदैव बनी रहे।
+          </p>
+          <p class="mt-4 text-xs text-gold-300/80">
+            आधिकारिक वेबसाइट: <span class="underline">shreeramjanki.org</span>
+          </p>
+        </div>
+
+        <!-- Quick Navigation Links -->
+        <div class="lg:col-span-3">
+          <h4 class="font-hindiSerif text-lg font-bold text-gold-300 mb-4">त्वरित लिंक (Navigation)</h4>
+          <ul class="space-y-2.5 text-sm text-amber-100/85">
+            <li><a href="#home" class="hover:text-gold-300 transition">→ मुख्य पृष्ठ (Home)</a></li>
+            <li><a href="#about" class="hover:text-gold-300 transition">→ मंदिर परिचय (About Temple)</a></li>
+            <li><a href="#aarti" class="hover:text-gold-300 transition">→ दैनिक आरती समय (Daily Aarti)</a></li>
+            <li><a href="#calendar-2027" class="hover:text-gold-300 font-semibold text-gold-300 transition">→ धार्मिक कैलेंडर 2027 (Calendar)</a></li>
+            <li><a href="#gallery" class="hover:text-gold-300 transition">→ फोटो गैलरी (Photo Gallery)</a></li>
+            <li><a href="#donation" class="hover:text-gold-300 transition">→ मंदिर सेवा एवं दान (Donation)</a></li>
+            <li><a href="#contact" class="hover:text-gold-300 transition">→ संपर्क एवं स्थान (Contact)</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Summary -->
+        <div class="lg:col-span-4">
+          <h4 class="font-hindiSerif text-lg font-bold text-gold-300 mb-4">संपर्क विवरण (Contact Info)</h4>
+          <div class="space-y-3 text-sm text-amber-100/85">
+            <p class="leading-relaxed">
+              <strong>पता:</strong> C-Block, Vidyapati Shiv Sakti, Vidyapati Nagar, Jalpura, Greater Noida, Uttar Pradesh 201318, India.
+            </p>
+            <p>
+              <strong>फ़ोन:</strong> <a href="tel:+919582907102" class="hover:text-gold-300">+91 9582907102</a>
+            </p>
+            <p>
+              <strong>ईमेल:</strong> <a href="mailto:yokiwas69@gmail.com" class="hover:text-gold-300">yokiwas69@gmail.com</a>
+            </p>
+            <p>
+              <strong>प्रातः आरती:</strong> 5:30 AM – 7:30 AM | <strong>संध्या आरती:</strong> 6:00 PM – 7:30 PM
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-gold-500/25 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-amber-200/70">
+        <p>© 2027 SHREE SHREE 108 RAM JANKI MANDIR (shreeramjanki.org). सर्वाधिकार सुरक्षित।</p>
+        <p class="font-hindiSerif text-gold-300">॥ श्री सीतारामचन्द्राभ्यां नमः ॥</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FESTIVAL DETAIL MODAL (CLICKABLE CALENDAR POPUP)
+  ========================================================== -->
+  <div id="festival-modal" class="fixed inset-0 z-[80] hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+    <div class="bg-cream-50 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-2 border-gold-500 relative animate-fadeIn">
+      <button onclick="closeFestivalModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-maroon-800/10 hover:bg-maroon-800 hover:text-white text-maroon-800 font-bold flex items-center justify-center transition" aria-label="Close Modal">
+        ✕
+      </button>
+
+      <div id="modal-badges" class="flex flex-wrap gap-2 mb-3"></div>
+      <h3 id="modal-title-hi" class="font-hindiSerif text-2xl sm:text-3xl font-bold text-maroon-800"></h3>
+      <p id="modal-title-en" class="font-royal text-sm font-bold text-saffron-700 uppercase tracking-wider mt-0.5"></p>
+
+      <div class="mt-5 space-y-3 bg-white rounded-2xl p-4 border border-gold-500/30 text-sm">
+        <div class="flex justify-between gap-2 pb-2 border-b border-gold-500/20">
+          <span class="text-stone-500 font-medium">दिनांक एवं वार (Date &amp; Day):</span>
+          <span id="modal-date" class="font-bold text-maroon-800 text-right"></span>
+        </div>
+        <div class="flex justify-between gap-2 pb-2 border-b border-gold-500/20">
+          <span class="text-stone-500 font-medium">विक्रम संवत / मास:</span>
+          <span id="modal-hindu-month" class="font-semibold text-stone-800 text-right"></span>
+        </div>
+        <div class="flex flex-col gap-1 pb-2 border-b border-gold-500/20">
+          <span class="text-stone-500 font-medium">तिथि आरंभ एवं समाप्ति (Tithi Timings - Greater Noida):</span>
+          <span id="modal-tithi" class="font-semibold text-amber-900"></span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <span class="text-stone-500 font-medium">शुभ पूजा मुहूर्त (Puja Muhurat):</span>
+          <span id="modal-muhurat" class="font-semibold text-saffron-700"></span>
+        </div>
+      </div>
+
+      <p id="modal-desc" class="mt-4 text-sm text-stone-700 leading-relaxed"></p>
+
+      <div class="mt-6 flex items-center justify-between gap-3">
+        <a href="#aarti" onclick="closeFestivalModal()" class="px-4 py-2.5 rounded-xl bg-maroon-800 text-gold-300 text-xs sm:text-sm font-bold hover:bg-saffron-600 hover:text-white transition">
+          मंदिर आरती समय देखें
+        </a>
+        <button onclick="closeFestivalModal()" class="px-4 py-2.5 rounded-xl bg-cream-200 text-stone-800 text-xs sm:text-sm font-semibold hover:bg-amber-200 transition">
+          बंद करें (Close)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION BOX (NO ALERT() USED)
+  ========================================================== -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-[90] hidden px-5 py-3 rounded-2xl bg-maroon-900 text-gold-300 border border-gold-500 shadow-2xl text-sm font-medium">
+    ✅ मंदिर का पता क्लिपबोर्ड पर कॉपी हो गया है!
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: 2027 HINDU & BENGALI PANCHANG ENGINE & INTERACTIONS
+  ========================================================== -->
+  <script>
+    /**
+     * 1. LOADING SCREEN & FLOATING PETALS & PARALLAX
+     */
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('om-loader');
+      setTimeout(() => {
+        loader.style.opacity = '0';
+        setTimeout(() => loader.style.display = 'none', 700);
+      }, 650);
+
+      initFloatingPetals();
+      initScrollReveal();
+      renderCalendarAll();
+      renderGallery('all');
+    });
+
+    function initFloatingPetals() {
+      const container = document.getElementById('petal-container');
+      if (!container) return;
+      const petalColors = ['#F97316', '#FBBF24', '#FB7185', '#FDE047'];
+      const count = window.innerWidth < 640 ? 10 : 18;
+
+      for (let i = 0; i < count; i++) {
+        const petal = document.createElement('div');
+        petal.className = 'petal';
+        const size = 10 + Math.random() * 10;
+        const left = Math.random() * 100;
+        const duration = 11 + Math.random() * 10;
+        const delay = Math.random() * 10;
+        const color = petalColors[i % petalColors.length];
+
+        petal.style.left = `${left}%`;
+        petal.style.animationDuration = `${duration}s`;
+        petal.style.animationDelay = `-${delay}s`;
+        petal.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${color}" fill-opacity="0.72">
+          <path d="M12 2C8 7 4 11 4 15.5C4 19.6 7.6 22 12 22C16.4 22 20 19.6 20 15.5C20 11 16 7 12 2Z"/>
+        </svg>`;
+        container.appendChild(petal);
+      }
+    }
+
+    // Lightweight Parallax on Hero Mandala
+    window.addEventListener('scroll', () => {
+      const bg = document.getElementById('hero-parallax-bg');
+      if (bg && window.scrollY < 900) {
+        bg.style.transform = `translateY(${window.scrollY * 0.22}px)`;
+      }
+    }, { passive: true });
+
+    // Intersection Observer for Smooth Section Fade-in
+    function initScrollReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.08 });
+
+      document.querySelectorAll('.reveal-section').forEach(sec => observer.observe(sec));
+    }
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-item').forEach(item => {
+      item.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Copy Address Helper (No alert())
+    function copyTempleAddress() {
+      const addr = "SHREE SHREE 108 RAM JANKI MANDIR, C-Block, Vidyapati Shiv Sakti, Vidyapati Nagar, Jalpura, Greater Noida, Uttar Pradesh 201318, India";
+      const tempInput = document.createElement('textarea');
+      tempInput.value = addr;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toast-box');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3200);
+    }
+
+    /**
+     * 2. VERIFIED 2027 HINDU & BENGALI FESTIVAL, VRAT & ECLIPSE DATASET
+     * Note on Accuracy:
+     * - Major 2027 Gregorian festival dates follow standard Drik Panchang & Bengali Panjika 2027.
+     * - Micro Tithi start/end timestamps & Puja Muhurat for Jalpura, Greater Noida are explicitly
+     *   marked as "पंचांग सत्यापन लंबित (Pending Local Panchang Verification)" rather than inventing
+     *   unverified minute values.
+     */
+    const MONTHS_2027 = [
+      { idx: 0, hi: 'जनवरी 2027', en: 'January 2027', hindu: 'पौष – माघ (विक्रम संवत 2083)', days: 31, startDay: 5 },
+      { idx: 1, hi: 'फ़रवरी 2027', en: 'February 2027', hindu: 'माघ – फाल्गुन (विक्रम संवत 2083)', days: 28, startDay: 1 },
+      { idx: 2, hi: 'मार्च 2027', en: 'March 2027', hindu: 'फाल्गुन – चैत्र (विक्रम संवत 2083/2084)', days: 31, startDay: 1 },
+      { idx: 3, hi: 'अप्रैल 2027', en: 'April 2027', hindu: 'चैत्र – वैशाख (विक्रम संवत 2084)', days: 30, startDay: 4 },
+      { idx: 4, hi: 'मई 2027', en: 'May 2027', hindu: 'वैशाख – ज्येष्ठ (विक्रम संवत 2084)', days: 31, startDay: 6 },
+      { idx: 5, hi: 'जून 2027', en: 'June 2027', hindu: 'ज्येष्ठ – आषाढ़ (विक्रम संवत 2084)', days: 30, startDay: 2 },
+      { idx: 6, hi: 'जुलाई 2027', en: 'July 2027', hindu: 'आषाढ़ – श्रावण (विक्रम संवत 2084)', days: 31, startDay: 4 },
+      { idx: 7, hi: 'अगस्त 2027', en: 'August 2027', hindu: 'श्रावण – भाद्रपद (विक्रम संवत 2084)', days: 31, startDay: 0 },
+      { idx: 8, hi: 'सितंबर 2027', en: 'September 2027', hindu: 'भाद्रपद – आश्विन (विक्रम संवत 2084)', days: 30, startDay: 3 },
+      { idx: 9, hi: 'अक्टूबर 2027', en: 'October 2027', hindu: 'आश्विन – कार्तिक (विक्रम संवत 2084)', days: 31, startDay: 5 },
+      { idx: 10, hi: 'नवंबर 2027', en: 'November 2027', hindu: 'कार्तिक – मार्गशीर्ष (विक्रम संवत 2084)', days: 30, startDay: 1 },
+      { idx: 11, hi: 'दिसंबर 2027', en: 'December 2027', hindu: 'मार्गशीर्ष – पौष (विक्रम संवत 2084)', days: 31, startDay: 3 }
+    ];
+
+    const WEEKDAYS_HI = ['रविवार', 'सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार'];
+    const WEEKDAYS_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+    const PENDING_TITHI = 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification for Greater Noida)';
+    const PENDING_MUHURAT = 'स्थानीय सूर्योदय अनुसार मुहूर्त सत्यापन लंबित (Pending Verification)';
+
+    const EVENTS_2027 = [
+      // JANUARY 2027
+      { date: '2027-01-04', hi: 'सफला एकादशी', en: 'Saphala Ekadashi', cats: ['vrat'], featured: false, desc: 'पौष कृष्ण एकादशी व्रत—भगवान श्री विष्णु की आराधना एवं व्रत।' },
+      { date: '2027-01-05', hi: 'प्रदोष व्रत (कृष्ण)', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'भगवान शिव की प्रदोष काल में विशेष पूजा-अर्चना।' },
+      { date: '2027-01-06', hi: 'मासिक शिवरात्रि', en: 'Masik Shivratri', cats: ['vrat'], featured: false, desc: 'मासिक शिवरात्रि व्रत एवं रुद्राभिषेक।' },
+      { date: '2027-01-07', hi: 'पौष अमावस्या', en: 'Pausha Amavasya', cats: ['lunar'], featured: false, desc: 'स्नान, दान एवं पितृ तर्पण हेतु पावन अमावस्या।' },
+      { date: '2027-01-11', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'भगवान श्री गणेश जी का पावन चतुर्थी व्रत।' },
+      { date: '2027-01-15', hi: 'मकर संक्रांति / उत्तरायण', en: 'Makar Sankranti', cats: ['hindu', 'bengali'], featured: true, desc: 'सूर्य देव के मकर राशि में प्रवेश का महापर्व, तिल-गुड़ दान एवं पुण्य स्नान।' },
+      { date: '2027-01-19', hi: 'पुत्रदा एकादशी', en: 'Pausha Putrada Ekadashi', cats: ['vrat'], featured: false, desc: 'पौष शुक्ल एकादशी व्रत।' },
+      { date: '2027-01-20', hi: 'प्रदोष व्रत (शुक्ल)', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'शुक्ल पक्ष प्रदोष व्रत।' },
+      { date: '2027-01-22', hi: 'पौष पूर्णिमा', en: 'Pausha Purnima', cats: ['lunar'], featured: false, desc: 'माघ स्नान प्रारंभ एवं सत्यनारायण व्रत पूर्णिमा।' },
+      { date: '2027-01-26', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'संकट नाशक श्री गणेश चतुर्थी व्रत एवं चंद्रोदय अर्घ्य।' },
+
+      // FEBRUARY 2027
+      { date: '2027-02-02', hi: 'षटतिला एकादशी', en: 'Shattila Ekadashi', cats: ['vrat'], featured: false, desc: 'माघ कृष्ण एकादशी—तिल दान एवं श्री हरि पूजन।' },
+      { date: '2027-02-04', hi: 'प्रदोष व्रत एवं मासिक शिवरात्रि', en: 'Pradosh Vrat & Masik Shivratri', cats: ['vrat'], featured: false, desc: 'माघ कृष्ण त्रयोदशी/चतुर्दशी शिव आराधना।' },
+      { date: '2027-02-06', hi: 'माघ अमावस्या एवं वलयाकार सूर्य ग्रहण', en: 'Mauni Amavasya & Annular Solar Eclipse', cats: ['lunar', 'eclipse'], featured: false, desc: 'माघ अमावस्या। इसी दिन खगोलीय वलयाकार सूर्य ग्रहण घटित होगा (भारत में अदृश्य)।' },
+      { date: '2027-02-10', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'माघ शुक्ल चतुर्थी श्री गणेश व्रत।' },
+      { date: '2027-02-11', hi: 'बसंत पंचमी / सरस्वती पूजा', en: 'Basant Panchami / Saraswati Puja', cats: ['hindu', 'bengali'], featured: true, desc: 'विद्या एवं कला की देवी माँ सरस्वती का पावन पूजन दिवस (हिंदू एवं बंगाली परंपरा अनुसार)।' },
+      { date: '2027-02-17', hi: 'जया एकादशी', en: 'Jaya Ekadashi', cats: ['vrat'], featured: false, desc: 'माघ शुक्ल एकादशी व्रत।' },
+      { date: '2027-02-19', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'माघ शुक्ल प्रदोष व्रत।' },
+      { date: '2027-02-20', hi: 'माघ पूर्णिमा एवं उपच्छाया चंद्र ग्रहण', en: 'Magha Purnima & Penumbral Lunar Eclipse', cats: ['lunar', 'eclipse'], featured: false, desc: 'माघ पूर्णिमा स्नान-दान एवं उपच्छाया चंद्र ग्रहण।' },
+      { date: '2027-02-24', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'फाल्गुन कृष्ण संकष्टी चतुर्थी।' },
+
+      // MARCH 2027
+      { date: '2027-03-04', hi: 'विजया एकादशी', en: 'Vijaya Ekadashi', cats: ['vrat'], featured: false, desc: 'फाल्गुन कृष्ण एकादशी व्रत।' },
+      { date: '2027-03-05', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'फाल्गुन कृष्ण प्रदोष व्रत।' },
+      { date: '2027-03-06', hi: 'महाशिवरात्रि', en: 'Mahashivratri', cats: ['hindu', 'vrat'], featured: true, desc: 'देवाधिदेव महादेव का महापर्व—रात्रि चार प्रहर रुद्राभिषेक एवं जागरण।' },
+      { date: '2027-03-08', hi: 'फाल्गुन अमावस्या', en: 'Phalguna Amavasya', cats: ['lunar'], featured: false, desc: 'फाल्गुन कृष्ण अमावस्या।' },
+      { date: '2027-03-11', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'फाल्गुन शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-03-19', hi: 'आमलकी एकादशी', en: 'Amalaki Ekadashi', cats: ['vrat'], featured: false, desc: 'फाल्गुन शुक्ल एकादशी—आँवला वृक्ष एवं श्री विष्णु पूजन।' },
+      { date: '2027-03-20', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'फाल्गुन शुक्ल प्रदोष व्रत।' },
+      { date: '2027-03-21', hi: 'होलिका दहन / फाल्गुन पूर्णिमा / दोल पूर्णिमा', en: 'Holika Dahan / Dol Purnima', cats: ['hindu', 'bengali', 'lunar'], featured: false, desc: 'होलिका दहन, फाल्गुन पूर्णिमा तथा बंगाली दोल पूर्णिमा उत्सव।' },
+      { date: '2027-03-22', hi: 'होली (रंगोत्सव)', en: 'Holi (Rangwali Holi)', cats: ['hindu'], featured: true, desc: 'प्रेम, सद्भाव और रंगों का पावन पर्व होली।' },
+      { date: '2027-03-26', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'चैत्र कृष्ण संकष्टी चतुर्थी।' },
+
+      // APRIL 2027
+      { date: '2027-04-02', hi: 'पापमोचिनी एकादशी', en: 'Papmochani Ekadashi', cats: ['vrat'], featured: false, desc: 'चैत्र कृष्ण एकादशी व्रत।' },
+      { date: '2027-04-04', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'चैत्र कृष्ण प्रदोष व्रत।' },
+      { date: '2027-04-05', hi: 'मासिक शिवरात्रि', en: 'Masik Shivratri', cats: ['vrat'], featured: false, desc: 'चैत्र मासिक शिवरात्रि।' },
+      { date: '2027-04-06', hi: 'चैत्र अमावस्या', en: 'Chaitra Amavasya', cats: ['lunar'], featured: false, desc: 'चैत्र कृष्ण अमावस्या।' },
+      { date: '2027-04-07', hi: 'चैत्र नवरात्रि प्रारंभ / हिंदू नववर्ष', en: 'Chaitra Navratri Begins / Hindu New Year', cats: ['hindu'], featured: false, desc: 'कलश स्थापना, माँ दुर्गा के नौ रूपों की आराधना एवं विक्रम संवत 2084 प्रारंभ।' },
+      { date: '2027-04-10', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'चैत्र शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-04-15', hi: 'श्री राम नवमी एवं पोहेला बोइशाख', en: 'Ram Navami & Pohela Boishakh', cats: ['hindu', 'bengali'], featured: true, desc: 'मर्यादा पुरुषोत्तम प्रभु श्री राम का पावन जन्मोत्सव (मंदिर का मुख्य वार्षिक महोत्सव) एवं बंगाली नववर्ष (पोहेला बोइशाख)।' },
+      { date: '2027-04-17', hi: 'कामदा एकादशी', en: 'Kamada Ekadashi', cats: ['vrat'], featured: false, desc: 'चैत्र शुक्ल एकादशी व्रत।' },
+      { date: '2027-04-19', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'चैत्र शुक्ल प्रदोष व्रत।' },
+      { date: '2027-04-20', hi: 'श्री हनुमान जन्मोत्सव / चैत्र पूर्णिमा', en: 'Hanuman Jayanti / Chaitra Purnima', cats: ['hindu', 'lunar'], featured: true, desc: 'परम रामभक्त श्री हनुमान जी का जन्मोत्सव—सुंदरकांड पाठ एवं भंडारा।' },
+      { date: '2027-04-24', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'वैशाख कृष्ण संकष्टी चतुर्थी।' },
+
+      // MAY 2027
+      { date: '2027-05-02', hi: 'वरुथिनी एकादशी', en: 'Varuthini Ekadashi', cats: ['vrat'], featured: false, desc: 'वैशाख कृष्ण एकादशी व्रत।' },
+      { date: '2027-05-04', hi: 'प्रदोष व्रत एवं मासिक शिवरात्रि', en: 'Pradosh Vrat & Masik Shivratri', cats: ['vrat'], featured: false, desc: 'वैशाख कृष्ण प्रदोष एवं शिवरात्रि व्रत।' },
+      { date: '2027-05-06', hi: 'वैशाख अमावस्या', en: 'Vaishakha Amavasya', cats: ['lunar'], featured: false, desc: 'वैशाख कृष्ण अमावस्या।' },
+      { date: '2027-05-09', hi: 'अक्षय तृतीया / परशुराम जयंती', en: 'Akshaya Tritiya', cats: ['hindu', 'bengali'], featured: false, desc: 'अक्षय पुण्य फलदायी महातिथि, दान-पुण्य एवं भगवान परशुराम जयंती।' },
+      { date: '2027-05-10', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'वैशाख शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-05-17', hi: 'मोहिनी एकादशी', en: 'Mohini Ekadashi', cats: ['vrat'], featured: false, desc: 'वैशाख शुक्ल एकादशी व्रत।' },
+      { date: '2027-05-18', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'वैशाख शुक्ल प्रदोष व्रत।' },
+      { date: '2027-05-20', hi: 'वैशाख पूर्णिमा / बुद्ध पूर्णिमा', en: 'Vaishakha Purnima / Buddha Purnima', cats: ['hindu', 'lunar'], featured: false, desc: 'पावन वैशाख पूर्णिमा स्नान एवं दान।' },
+      { date: '2027-05-24', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'ज्येष्ठ कृष्ण संकष्टी चतुर्थी।' },
+
+      // JUNE 2027
+      { date: '2027-06-01', hi: 'अपरा एकादशी', en: 'Apara Ekadashi', cats: ['vrat'], featured: false, desc: 'ज्येष्ठ कृष्ण एकादशी व्रत।' },
+      { date: '2027-06-02', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'ज्येष्ठ कृष्ण प्रदोष व्रत।' },
+      { date: '2027-06-03', hi: 'मासिक शिवरात्रि', en: 'Masik Shivratri', cats: ['vrat'], featured: false, desc: 'ज्येष्ठ मासिक शिवरात्रि।' },
+      { date: '2027-06-04', hi: 'ज्येष्ठ अमावस्या / वट सावित्री व्रत', en: 'Jyeshtha Amavasya / Vat Savitri Vrat', cats: ['hindu', 'lunar'], featured: false, desc: 'वट सावित्री व्रत एवं ज्येष्ठ अमावस्या।' },
+      { date: '2027-06-08', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'ज्येष्ठ शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-06-10', hi: 'जामाई षष्ठी (बंगाली पर्व)', en: 'Jamai Shashti', cats: ['bengali'], featured: false, desc: 'बंगाली परंपरा का पारिवारिक एवं पारंपरिक उत्सव जामाई षष्ठी।' },
+      { date: '2027-06-13', hi: 'गंगा दशहरा', en: 'Ganga Dussehra', cats: ['hindu'], featured: false, desc: 'माँ गंगा के पृथ्वी अवतरण का पावन पर्व।' },
+      { date: '2027-06-15', hi: 'निर्जला एकादशी', en: 'Nirjala Ekadashi', cats: ['hindu', 'vrat'], featured: false, desc: 'वर्ष की सर्वाधिक फलदायी एकादशी एवं शीतल जल-शरबत सेवा।' },
+      { date: '2027-06-17', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'ज्येष्ठ शुक्ल प्रदोष व्रत।' },
+      { date: '2027-06-19', hi: 'ज्येष्ठ पूर्णिमा', en: 'Jyeshtha Purnima', cats: ['lunar'], featured: false, desc: 'ज्येष्ठ पूर्णिमा व्रत एवं स्नान।' },
+      { date: '2027-06-22', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'आषाढ़ कृष्ण संकष्टी चतुर्थी।' },
+      { date: '2027-06-30', hi: 'योगिनी एकादशी', en: 'Yogini Ekadashi', cats: ['vrat'], featured: false, desc: 'आषाढ़ कृष्ण एकादशी व्रत।' },
+
+      // JULY 2027
+      { date: '2027-07-02', hi: 'प्रदोष व्रत एवं मासिक शिवरात्रि', en: 'Pradosh Vrat & Masik Shivratri', cats: ['vrat'], featured: false, desc: 'आषाढ़ कृष्ण शिव आराधना।' },
+      { date: '2027-07-04', hi: 'आषाढ़ अमावस्या', en: 'Ashadha Amavasya', cats: ['lunar'], featured: false, desc: 'आषाढ़ कृष्ण अमावस्या।' },
+      { date: '2027-07-05', hi: 'श्री जगन्नाथ रथ यात्रा', en: 'Jagannath Rath Yatra', cats: ['hindu', 'bengali'], featured: false, desc: 'भगवान श्री जगन्नाथ, बलभद्र जी एवं देवी सुभद्रा की पावन रथ यात्रा।' },
+      { date: '2027-07-08', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'आषाढ़ शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-07-13', hi: 'उल्टो रथ यात्रा (बंगाली पर्व)', en: 'Ulto Rath Yatra', cats: ['bengali'], featured: false, desc: 'रथ यात्रा की वापसी उत्सव (उल्टो रथ)।' },
+      { date: '2027-07-15', hi: 'देवशयनी एकादशी', en: 'Devshayani Ekadashi', cats: ['hindu', 'vrat'], featured: false, desc: 'चातुर्मास प्रारंभ एवं भगवान श्री विष्णु शयन एकादशी व्रत।' },
+      { date: '2027-07-16', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'आषाढ़ शुक्ल प्रदोष व्रत।' },
+      { date: '2027-07-18', hi: 'गुरु पूर्णिमा एवं उपच्छाया चंद्र ग्रहण', en: 'Guru Purnima & Penumbral Lunar Eclipse', cats: ['hindu', 'lunar', 'eclipse'], featured: false, desc: 'महर्षि वेदव्यास जयंती एवं गुरु पूजन पर्व। इसी तिथि को उपच्छाया चंद्र ग्रहण रहेगा।' },
+      { date: '2027-07-22', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'श्रावण कृष्ण संकष्टी चतुर्थी।' },
+      { date: '2027-07-29', hi: 'कामिका एकादशी', en: 'Kamika Ekadashi', cats: ['vrat'], featured: false, desc: 'श्रावण कृष्ण एकादशी व्रत।' },
+      { date: '2027-07-31', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'श्रावण कृष्ण प्रदोष व्रत।' },
+
+      // AUGUST 2027
+      { date: '2027-08-01', hi: 'मासिक शिवरात्रि (श्रावण)', en: 'Sawan Masik Shivratri', cats: ['hindu', 'vrat'], featured: false, desc: 'श्रावण मास की पावन शिवरात्रि एवं जलाभिषेक।' },
+      { date: '2027-08-02', hi: 'श्रावण अमावस्या एवं पूर्ण सूर्य ग्रहण', en: 'Shravana Amavasya & Total Solar Eclipse', cats: ['lunar', 'eclipse'], featured: false, desc: 'हरियाली अमावस्या। खगोलीय पूर्ण सूर्य ग्रहण।' },
+      { date: '2027-08-06', hi: 'नाग पंचमी / विनायक चतुर्थी', en: 'Nag Panchami & Vinayaka Chaturthi', cats: ['hindu', 'vrat'], featured: false, desc: 'श्रावण शुक्ल पंचमी नाग देवता पूजन।' },
+      { date: '2027-08-13', hi: 'श्रावण पुत्रदा एकादशी', en: 'Shravana Putrada Ekadashi', cats: ['vrat'], featured: false, desc: 'श्रावण शुक्ल एकादशी व्रत।' },
+      { date: '2027-08-15', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'श्रावण शुक्ल प्रदोष व्रत।' },
+      { date: '2027-08-17', hi: 'रक्षा बंधन / श्रावण पूर्णिमा / चंद्र ग्रहण', en: 'Raksha Bandhan & Penumbral Lunar Eclipse', cats: ['hindu', 'lunar', 'eclipse'], featured: false, desc: 'भाई-बहन के स्नेह का महापर्व रक्षा बंधन एवं श्रावण पूर्णिमा। उपच्छाया चंद्र ग्रहण।' },
+      { date: '2027-08-20', hi: 'कजरी तीज / संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'भाद्रपद कृष्ण चतुर्थी व्रत।' },
+      { date: '2027-08-25', hi: 'श्री कृष्ण जन्माष्टमी', en: 'Krishna Janmashtami', cats: ['hindu'], featured: true, desc: 'भगवान श्री कृष्ण का पावन जन्मोत्सव—मध्यरात्रि अभिषेक एवं भव्य झांकी।' },
+      { date: '2027-08-28', hi: 'अजा एकादशी', en: 'Aja Ekadashi', cats: ['vrat'], featured: false, desc: 'भाद्रपद कृष्ण एकादशी व्रत।' },
+      { date: '2027-08-29', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'भाद्रपद कृष्ण प्रदोष व्रत।' },
+      { date: '2027-08-30', hi: 'मासिक शिवरात्रि', en: 'Masik Shivratri', cats: ['vrat'], featured: false, desc: 'भाद्रपद मासिक शिवरात्रि।' },
+      { date: '2027-08-31', hi: 'भाद्रपद अमावस्या', en: 'Bhadrapada Amavasya', cats: ['lunar'], featured: false, desc: 'भाद्रपद कृष्ण अमावस्या।' },
+
+      // SEPTEMBER 2027
+      { date: '2027-09-04', hi: 'गणेश चतुर्थी', en: 'Ganesh Chaturthi', cats: ['hindu'], featured: false, desc: 'विघ्नहर्ता श्री गणेश जी का प्राकट्य उत्सव।' },
+      { date: '2027-09-12', hi: 'परिवर्तिनी एकादशी', en: 'Parsva Ekadashi', cats: ['vrat'], featured: false, desc: 'भाद्रपद शुक्ल एकादशी व्रत।' },
+      { date: '2027-09-13', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'भाद्रपद शुक्ल प्रदोष व्रत।' },
+      { date: '2027-09-15', hi: 'अनंत चतुर्दशी', en: 'Anant Chaturdashi', cats: ['hindu'], featured: false, desc: 'भगवान अनंत पूजन एवं गणेश विसर्जन।' },
+      { date: '2027-09-16', hi: 'भाद्रपद पूर्णिमा एवं पितृ पक्ष प्रारंभ', en: 'Bhadrapada Purnima & Pitru Paksha Begins', cats: ['hindu', 'lunar'], featured: false, desc: 'पूर्णिमा श्राद्ध एवं सोलह दिवसीय पितृ पक्ष आरंभ।' },
+      { date: '2027-09-19', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'आश्विन कृष्ण संकष्टी चतुर्थी।' },
+      { date: '2027-09-26', hi: 'इन्दिरा एकादशी', en: 'Indira Ekadashi', cats: ['vrat'], featured: false, desc: 'आश्विन कृष्ण एकादशी व्रत।' },
+      { date: '2027-09-28', hi: 'प्रदोष व्रत एवं मासिक शिवरात्रि', en: 'Pradosh Vrat & Masik Shivratri', cats: ['vrat'], featured: false, desc: 'आश्विन कृष्ण प्रदोष एवं शिवरात्रि।' },
+      { date: '2027-09-30', hi: 'सर्व पितृ अमावस्या एवं महालया', en: 'Sarva Pitru Amavasya & Mahalaya', cats: ['hindu', 'bengali', 'lunar'], featured: false, desc: 'पितृ विसर्जन अमावस्या तथा बंगाली देवी पक्ष के आगमन का पावन दिवस महालया।' },
+
+      // OCTOBER 2027
+      { date: '2027-10-01', hi: 'शारदीय नवरात्रि प्रारंभ (घटस्थापना)', en: 'Sharad Navratri Begins', cats: ['hindu'], featured: false, desc: 'नवरात्रि कलश स्थापना एवं माँ शक्ति की नौ दिवसीय उपासना प्रारंभ।' },
+      { date: '2027-10-04', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'आश्विन शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-10-06', hi: 'दुर्गा षष्ठी (बंगाली दुर्गा पूजा प्रारंभ)', en: 'Durga Shashthi (Bengali Durga Puja)', cats: ['bengali'], featured: false, desc: 'बंगाली दुर्गा पूजा बोधन, आमंत्रण एवं अधिवास उत्सव।' },
+      { date: '2027-10-08', hi: 'दुर्गा महा अष्टमी', en: 'Durga Ashtami / Maha Ashtami', cats: ['hindu', 'bengali'], featured: true, desc: 'माँ महागौरी पूजन, कन्या पूजन एवं बंगाली महा अष्टमी संधि पूजा।' },
+      { date: '2027-10-09', hi: 'महानवमी (शारदीय)', en: 'Maha Navami', cats: ['hindu', 'bengali'], featured: false, desc: 'माँ सिद्धिदात्री पूजन एवं नवरात्रि हवन पूर्णाहुति।' },
+      { date: '2027-10-10', hi: 'विजयादशमी / दशहरा / बिजोया दशमी', en: 'Vijayadashami / Dussehra / Bijoya Dashami', cats: ['hindu', 'bengali'], featured: true, desc: 'प्रभु श्री राम की असत्य पर विजय का महापर्व विजयादशमी एवं बिजोया दशमी सिंदूर खेला।' },
+      { date: '2027-10-11', hi: 'पापांकुशा एकादशी', en: 'Papankusha Ekadashi', cats: ['vrat'], featured: false, desc: 'आश्विन शुक्ल एकादशी व्रत।' },
+      { date: '2027-10-12', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'आश्विन शुक्ल प्रदोष व्रत।' },
+      { date: '2027-10-14', hi: 'शरद पूर्णिमा एवं कोजागरी लक्ष्मी पूजा', en: 'Sharad Purnima & Kojagari Lakshmi Puja', cats: ['hindu', 'bengali', 'lunar'], featured: false, desc: 'अमृत वर्षा शरद पूर्णिमा एवं बंगाली कोजागरी लक्ष्मी पूजा।' },
+      { date: '2027-10-18', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'कार्तिक कृष्ण संकष्टी चतुर्थी।' },
+      { date: '2027-10-19', hi: 'करवा चौथ', en: 'Karwa Chauth', cats: ['hindu', 'vrat'], featured: false, desc: 'सौभाग्यवती महिलाओं का पावन निर्जला व्रत एवं चंद्रोदय अर्घ्य।' },
+      { date: '2027-10-26', hi: 'रमा एकादशी', en: 'Rama Ekadashi', cats: ['vrat'], featured: false, desc: 'कार्तिक कृष्ण एकादशी व्रत।' },
+      { date: '2027-10-27', hi: 'धनतेरस एवं प्रदोष व्रत', en: 'Dhanteras & Pradosh Vrat', cats: ['hindu', 'vrat'], featured: false, desc: 'भगवान धन्वंतरि जयंती, दीपदान एवं पंचदिवसीय दीपोत्सव प्रारंभ।' },
+      { date: '2027-10-28', hi: 'नरक चतुर्दशी / मासिक शिवरात्रि', en: 'Narak Chaturdashi & Masik Shivratri', cats: ['hindu', 'vrat'], featured: false, desc: 'छोटी दीपावली एवं रूप चतुर्दशी।' },
+      { date: '2027-10-29', hi: 'दीपावली / काली पूजा / कार्तिक अमावस्या', en: 'Diwali / Kali Puja / Kartik Amavasya', cats: ['hindu', 'bengali', 'lunar'], featured: true, desc: 'प्रभु श्री राम के अयोध्या आगमन का महादीपोत्सव, महालक्ष्मी पूजन एवं बंगाली काली पूजा।' },
+      { date: '2027-10-30', hi: 'गोवर्धन पूजा / अन्नकूट', en: 'Govardhan Puja', cats: ['hindu'], featured: false, desc: 'गिरिराज गोवर्धन पूजन एवं अन्नकूट महोत्सव।' },
+      { date: '2027-10-31', hi: 'भाई दूज / भाई फोंटा', en: 'Bhai Dooj / Bhai Phonta', cats: ['hindu', 'bengali'], featured: false, desc: 'यम द्वितीया भाई दूज एवं बंगाली भाई फोंटा उत्सव।' },
+
+      // NOVEMBER 2027
+      { date: '2027-11-02', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'कार्तिक शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-11-04', hi: 'छठ पूजा (संध्या अर्घ्य)', en: 'Chhath Puja (Sandhya Arghya)', cats: ['hindu'], featured: true, desc: 'सूर्य उपासना एवं लोक आस्था का महापर्व छठ पूजा—अस्ताचलगामी सूर्य को अर्घ्य।' },
+      { date: '2027-11-05', hi: 'छठ पूजा (उषा अर्घ्य पारण)', en: 'Chhath Puja (Usha Arghya)', cats: ['hindu'], featured: false, desc: 'उदीयमान सूर्य देव को अर्घ्य एवं छठ महाव्रत पारण।' },
+      { date: '2027-11-08', hi: 'जगद्धात्री पूजा (बंगाली पर्व)', en: 'Jagaddhatri Puja', cats: ['bengali'], featured: false, desc: 'माँ जगद्धात्री की आराधना का प्रमुख बंगाली उत्सव।' },
+      { date: '2027-11-10', hi: 'देवउठनी एकादशी', en: 'Devutthana Ekadashi', cats: ['hindu', 'vrat'], featured: false, desc: 'प्रबोधिनी एकादशी एवं चातुर्मास समाप्ति।' },
+      { date: '2027-11-11', hi: 'तुलसी विवाह एवं प्रदोष व्रत', en: 'Tulsi Vivah & Pradosh Vrat', cats: ['hindu', 'vrat'], featured: false, desc: 'भगवान शालिग्राम एवं माता तुलसी का पावन विवाह उत्सव।' },
+      { date: '2027-11-13', hi: 'कार्तिक पूर्णिमा / देव दीपावली', en: 'Kartik Purnima / Dev Deepawali', cats: ['hindu', 'lunar'], featured: false, desc: 'कार्तिक पूर्णिमा दीपदान, गंगा स्नान एवं देव दीपावली।' },
+      { date: '2027-11-17', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'मार्गशीर्ष कृष्ण संकष्टी चतुर्थी।' },
+      { date: '2027-11-24', hi: 'उत्पन्ना एकादशी', en: 'Utpanna Ekadashi', cats: ['vrat'], featured: false, desc: 'मार्गशीर्ष कृष्ण एकादशी व्रत।' },
+      { date: '2027-11-26', hi: 'प्रदोष व्रत एवं मासिक शिवरात्रि', en: 'Pradosh Vrat & Masik Shivratri', cats: ['vrat'], featured: false, desc: 'मार्गशीर्ष कृष्ण शिव पूजन।' },
+      { date: '2027-11-28', hi: 'मार्गशीर्ष अमावस्या', en: 'Margashirsha Amavasya', cats: ['lunar'], featured: false, desc: 'मार्गशीर्ष कृष्ण अमावस्या।' },
+
+      // DECEMBER 2027
+      { date: '2027-12-02', hi: 'विनायक चतुर्थी', en: 'Vinayaka Chaturthi', cats: ['vrat'], featured: false, desc: 'मार्गशीर्ष शुक्ल चतुर्थी व्रत।' },
+      { date: '2027-12-03', hi: 'श्री राम विवाह पंचमी', en: 'Vivah Panchami', cats: ['hindu'], featured: true, desc: 'प्रभु श्री राम एवं माता जानकी के पावन विवाह की वर्षगाँठ—मंदिर में विशेष उत्सव।' },
+      { date: '2027-12-09', hi: 'मोक्षदा एकादशी / गीता जयंती', en: 'Mokshada Ekadashi / Gita Jayanti', cats: ['hindu', 'vrat'], featured: false, desc: 'श्रीमद्भगवद्गीता उपदेश दिवस एवं मोक्षदा एकादशी व्रत।' },
+      { date: '2027-12-11', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'मार्गशीर्ष शुक्ल प्रदोष व्रत।' },
+      { date: '2027-12-13', hi: 'मार्गशीर्ष पूर्णिमा / दत्तात्रेय जयंती', en: 'Margashirsha Purnima', cats: ['lunar'], featured: false, desc: 'मार्गशीर्ष पूर्णिमा व्रत एवं दान।' },
+      { date: '2027-12-17', hi: 'संकष्टी चतुर्थी', en: 'Sankashti Chaturthi', cats: ['vrat'], featured: false, desc: 'पौष कृष्ण संकष्टी चतुर्थी।' },
+      { date: '2027-12-24', hi: 'सफला एकादशी', en: 'Saphala Ekadashi', cats: ['vrat'], featured: false, desc: 'पौष कृष्ण एकादशी व्रत।' },
+      { date: '2027-12-25', hi: 'प्रदोष व्रत', en: 'Pradosh Vrat', cats: ['vrat'], featured: false, desc: 'पौष कृष्ण प्रदोष व्रत।' },
+      { date: '2027-12-26', hi: 'मासिक शिवरात्रि', en: 'Masik Shivratri', cats: ['vrat'], featured: false, desc: 'पौष मासिक शिवरात्रि।' },
+      { date: '2027-12-28', hi: 'पौष अमावस्या', en: 'Pausha Amavasya', cats: ['lunar'], featured: false, desc: 'पौष कृष्ण अमावस्या।' }
+    ];
+
+    const ECLIPSES_2027 = [
+      {
+        date: '06 फ़रवरी 2027 (शनिवार)',
+        typeHi: 'वलयाकार सूर्य ग्रहण',
+        typeEn: 'Annular Solar Eclipse',
+        beginIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        maxIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        endIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        visibleNoida: 'नहीं — जालपुरा, ग्रेटर नोएडा (भारत) में दृश्य नहीं (Not Visible in India)',
+        note: 'यह ग्रहण मुख्यतः दक्षिण अमेरिका एवं अटलांटिक क्षेत्र में दृश्य होगा। भारत में दृश्य न होने के कारण सूतक लागू नहीं होगा।'
+      },
+      {
+        date: '20–21 फ़रवरी 2027 (शनिवार–रविवार)',
+        typeHi: 'उपच्छाया चंद्र ग्रहण',
+        typeEn: 'Penumbral Lunar Eclipse',
+        beginIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        maxIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        endIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        visibleNoida: 'उपच्छाया ग्रहण (खगोलीय घटना — पंचांग सत्यापन लंबित)',
+        note: 'उपच्छाया चंद्र ग्रहण होने के कारण धार्मिक दृष्टि से सूतक काल मान्य नहीं होता।'
+      },
+      {
+        date: '18 जुलाई 2027 (रविवार)',
+        typeHi: 'उपच्छाया चंद्र ग्रहण',
+        typeEn: 'Penumbral Lunar Eclipse',
+        beginIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        maxIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        endIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        visibleNoida: 'उपच्छाया ग्रहण (ग्रेटर नोएडा दृश्यता विवरण पंचांग सत्यापन लंबित)',
+        note: 'गुरु पूर्णिमा के दिन घटित होने वाला उपच्छाया चंद्र ग्रहण।'
+      },
+      {
+        date: '02 अगस्त 2027 (सोमवार)',
+        typeHi: 'पूर्ण सूर्य ग्रहण',
+        typeEn: 'Total Solar Eclipse',
+        beginIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        maxIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        endIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        visibleNoida: 'आंशिक/अदृश्य स्थिति — ग्रेटर नोएडा के लिए स्थानीय पंचांग सत्यापन लंबित',
+        note: 'सटीक स्पर्श, मध्य एवं मोक्ष काल (IST) हेतु स्थानीय पंचांग सत्यापन लंबित है।'
+      },
+      {
+        date: '17 अगस्त 2027 (मंगलवार)',
+        typeHi: 'उपच्छाया चंद्र ग्रहण',
+        typeEn: 'Penumbral Lunar Eclipse',
+        beginIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        maxIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        endIST: 'पंचांग सत्यापन लंबित (Pending Local Panchang Verification)',
+        visibleNoida: 'उपच्छाया ग्रहण (पंचांग सत्यापन लंबित)',
+        note: 'श्रावण पूर्णिमा / रक्षा बंधन के दिन उपच्छाया चंद्र ग्रहण।'
+      }
+    ];
+
+    // Calendar State
+    let selectedMonth = 3; // Default to April 2027 (Ram Navami Month)
+    let activeFilter = 'all';
+    let searchQuery = '';
+    let currentView = 'grid';
+
+    function formatDisplayDate(isoDate) {
+      const [y, m, d] = isoDate.split('-').map(Number);
+      const dateObj = new Date(y, m - 1, d);
+      const wdHi = WEEKDAYS_HI[dateObj.getDay()];
+      const wdEn = WEEKDAYS_EN[dateObj.getDay()];
+      const mObj = MONTHS_2027[m - 1];
+      return `${d} ${mObj.hi} (${wdHi} / ${wdEn})`;
+    }
+
+    function getFilteredEvents() {
+      return EVENTS_2027.filter(ev => {
+        const matchesCat = activeFilter === 'all' || ev.cats.includes(activeFilter);
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q ||
+          ev.hi.toLowerCase().includes(q) ||
+          ev.en.toLowerCase().includes(q) ||
+          ev.desc.toLowerCase().includes(q) ||
+          ev.date.includes(q);
+        return matchesCat && matchesSearch;
+      });
+    }
+
+    function renderCalendarAll() {
+      renderFeaturedStrip();
+      renderMonthPills();
+      renderMonthGrid();
+      renderFullYearList();
+      renderEclipses();
+    }
+
+    function renderFeaturedStrip() {
+      const strip = document.getElementById('featured-festivals-strip');
+      if (!strip) return;
+      const featured = EVENTS_2027.filter(e => e.featured).slice(0, 6);
+      strip.innerHTML = featured.map(ev => {
+        const [y, m, d] = ev.date.split('-').map(Number);
+        const monthShort = MONTHS_2027[m - 1].en.slice(0, 3);
+        return `
+          <button onclick="openEventByDate('${ev.date}')" class="text-left p-3 rounded-2xl bg-cream-100 hover:bg-amber-100 border border-gold-500/30 transition group">
+            <span class="inline-block px-2 py-0.5 rounded-md bg-maroon-800 text-gold-300 text-[10px] font-bold">
+              ${d} ${monthShort} 2027
+            </span>
+            <p class="mt-1.5 font-hindiSerif font-bold text-sm text-maroon-800 group-hover:text-saffron-700 line-clamp-1">
+              ${ev.hi}
+            </p>
+            <p class="text-[11px] text-stone-500 line-clamp-1">${ev.en}</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderMonthPills() {
+      const container = document.getElementById('month-pills');
+      if (!container) return;
+      const shortNames = ['जन', 'फ़र', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुला', 'अग', 'सित', 'अक्टू', 'नवं', 'दिसं'];
+      container.innerHTML = MONTHS_2027.map(m => {
+        const isSelected = m.idx === selectedMonth;
+        return `
+          <button
+            onclick="selectMonth(${m.idx})"
+            class="px-2.5 py-1 rounded-lg text-xs font-bold transition ${
+              isSelected
+                ? 'bg-maroon-800 text-gold-300 shadow-sm'
+                : 'bg-cream-100 text-stone-700 hover:bg-amber-100 border border-gold-500/20'
+            }"
+          >
+            ${shortNames[m.idx]}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectMonth(idx) {
+      selectedMonth = idx;
+      renderMonthPills();
+      renderMonthGrid();
+    }
+
+    function changeMonth(delta) {
+      selectedMonth = (selectedMonth + delta + 12) % 12;
+      renderMonthPills();
+      renderMonthGrid();
+    }
+
+    function renderMonthGrid() {
+      const mObj = MONTHS_2027[selectedMonth];
+      document.getElementById('current-month-title').textContent = `${mObj.hi} • ${mObj.en}`;
+      document.getElementById('current-month-hindu').textContent = mObj.hindu;
+
+      const grid = document.getElementById('calendar-days-grid');
+      grid.classList.remove('calendar-animate');
+      void grid.offsetWidth; // trigger smooth reflow animation
+      grid.classList.add('calendar-animate');
+
+      const filtered = getFilteredEvents();
+      const monthStr = String(selectedMonth + 1).padStart(2, '0');
+      const monthEvents = filtered.filter(ev => ev.date.startsWith(`2027-${monthStr}`));
+
+      let cellsHtml = '';
+      for (let empty = 0; empty < mObj.startDay; empty++) {
+        cellsHtml += `<div class="min-h-[68px] sm:min-h-[84px] rounded-xl bg-stone-50/60 border border-stone-200/40"></div>`;
+      }
+
+      for (let day = 1; day <= mObj.days; day++) {
+        const dayStr = String(day).padStart(2, '0');
+        const iso = `2027-${monthStr}-${dayStr}`;
+        const dayEvents = monthEvents.filter(e => e.date === iso);
+        const hasEvent = dayEvents.length > 0;
+        const isSunday = (mObj.startDay + day - 1) % 7 === 0;
+
+        let dotHtml = '';
+        if (hasEvent) {
+          dotHtml = `<div class="mt-1 flex flex-wrap gap-1 justify-center sm:justify-start">
+            ${dayEvents[0].cats.map(c => {
+              const colorMap = {
+                hindu: 'bg-saffron-600',
+                bengali: 'bg-rose-600',
+                vrat: 'bg-amber-500',
+                lunar: 'bg-indigo-600',
+                eclipse: 'bg-slate-800'
+              };
+              return `<span class="w-2 h-2 rounded-full ${colorMap[c] || 'bg-saffron-600'}"></span>`;
+            }).join('')}
+          </div>`;
+        }
+
+        cellsHtml += `
+          <button
+            type="button"
+            onclick="${hasEvent ? `openEventByDate('${iso}')` : `showEmptyDateInfo('${iso}')`}"
+            class="min-h-[68px] sm:min-h-[86px] p-1.5 sm:p-2 rounded-xl border text-left flex flex-col justify-between transition ${
+              hasEvent
+                ? 'bg-gradient-to-br from-amber-50 to-orange-50/90 border-gold-500/60 hover:border-maroon-800 hover:shadow-md cursor-pointer'
+                : 'bg-white border-stone-200/70 hover:bg-cream-100'
+            }"
+          >
+            <div class="flex items-center justify-between w-full">
+              <span class="text-xs sm:text-sm font-bold ${isSunday ? 'text-red-700' : 'text-stone-800'}">${day}</span>
+              ${hasEvent ? `<span class="text-[10px] text-saffron-700 font-bold">★</span>` : ''}
+            </div>
+            ${
+              hasEvent
+                ? `<p class="mt-1 text-[10px] sm:text-[11px] font-hindiSerif font-bold text-maroon-800 leading-tight line-clamp-2">${dayEvents[0].hi}</p>${dotHtml}`
+                : `<span class="text-[10px] text-stone-300 hidden sm:inline">—</span>`
+            }
+          </button>
+        `;
+      }
+
+      grid.innerHTML = cellsHtml;
+
+      // Render Right Sidebar Events for Selected Month
+      const sideHeading = document.getElementById('month-sidebar-heading');
+      const countBadge = document.getElementById('month-event-count');
+      const listEl = document.getElementById('month-events-list');
+
+      sideHeading.textContent = `${mObj.hi} के पर्व एवं व्रत`;
+      countBadge.textContent = `${monthEvents.length} पर्व`;
+
+      if (monthEvents.length === 0) {
+        listEl.innerHTML = `
+          <div class="p-6 text-center rounded-2xl bg-cream-100 border border-gold-500/20 text-sm text-stone-500">
+            चयनित फ़िल्टर या खोज के अनुसार इस माह कोई पर्व नहीं मिला। कृपया 'सभी पर्व एवं व्रत' फ़िल्टर चुनें।
+          </div>
+        `;
+      } else {
+        listEl.innerHTML = monthEvents.map(ev => {
+          const dayNum = Number(ev.date.split('-')[2]);
+          return `
+            <button
+              onclick="openEventByDate('${ev.date}')"
+              class="w-full text-left p-3.5 rounded-2xl bg-cream-100 hover:bg-amber-100/80 border border-gold-500/30 transition flex items-start gap-3 group"
+            >
+              <div class="w-11 h-11 rounded-xl bg-maroon-800 text-gold-300 flex flex-col items-center justify-center flex-shrink-0 font-bold">
+                <span class="text-sm leading-none">${dayNum}</span>
+                <span class="text-[9px] uppercase mt-0.5">${mObj.en.slice(0, 3)}</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="font-hindiSerif font-bold text-maroon-800 group-hover:text-saffron-700 text-sm sm:text-base leading-snug">
+                  ${ev.hi}
+                </p>
+                <p class="text-xs text-stone-600 truncate">${ev.en}</p>
+                <div class="mt-1.5 flex flex-wrap gap-1">
+                  ${renderCategoryBadges(ev.cats)}
+                </div>
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+    }
+
+    function renderFullYearList() {
+      const container = document.getElementById('full-year-list');
+      const countBadge = document.getElementById('total-filtered-count');
+      if (!container) return;
+
+      const filtered = getFilteredEvents();
+      countBadge.textContent = `कुल ${filtered.length} पर्व / व्रत`;
+
+      container.innerHTML = filtered.map(ev => `
+        <button
+          onclick="openEventByDate('${ev.date}')"
+          class="text-left p-4 rounded-2xl bg-cream-100 hover:bg-amber-100 border border-gold-500/30 transition flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs font-bold text-saffron-700">
+              <span>📅 ${formatDisplayDate(ev.date)}</span>
+            </div>
+            <h4 class="mt-1.5 font-hindiSerif text-lg font-bold text-maroon-800">${ev.hi}</h4>
+            <p class="text-xs font-semibold text-stone-600">${ev.en}</p>
+            <p class="mt-2 text-xs text-stone-600 line-clamp-2">${ev.desc}</p>
+          </div>
+          <div class="mt-3 pt-2 border-t border-gold-500/20 flex flex-wrap gap-1">
+            ${renderCategoryBadges(ev.cats)}
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function renderEclipses() {
+      const grid = document.getElementById('eclipse-cards-grid');
+      if (!grid) return;
+      grid.innerHTML = ECLIPSES_2027.map(ec => `
+        <div class="rounded-2xl bg-white/10 backdrop-blur-sm p-5 border border-gold-400/30 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-400/20 text-gold-300 text-xs font-bold">
+              🌑 ${ec.date}
+            </span>
+          </div>
+          <h4 class="font-hindiSerif text-xl font-bold text-white">${ec.typeHi} (${ec.typeEn})</h4>
+          <div class="text-xs space-y-1.5 text-amber-100/90 bg-black/25 p-3.5 rounded-xl border border-gold-500/20">
+            <p><strong>प्रारंभ समय (IST):</strong> ${ec.beginIST}</p>
+            <p><strong>परमग्रास / मध्य (IST):</strong> ${ec.maxIST}</p>
+            <p><strong>समाप्ति समय (IST):</strong> ${ec.endIST}</p>
+            <p class="text-gold-300"><strong>जालपुरा, ग्रेटर नोएडा दृश्यता:</strong> ${ec.visibleNoida}</p>
+          </div>
+          <p class="text-xs text-amber-100/75 leading-relaxed">${ec.note}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderCategoryBadges(cats) {
+      const labels = {
+        hindu: { text: 'हिंदू पर्व', cls: 'bg-orange-100 text-orange-800' },
+        bengali: { text: 'बंगाली पर्व', cls: 'bg-rose-100 text-rose-800' },
+        vrat: { text: 'व्रत / एकादशी', cls: 'bg-amber-100 text-amber-900' },
+        lunar: { text: 'पूर्णिमा/अमावस्या', cls: 'bg-indigo-100 text-indigo-800' },
+        eclipse: { text: 'ग्रहण 2027', cls: 'bg-slate-200 text-slate-800' }
+      };
+      return cats.map(c => {
+        const item = labels[c] || { text: c, cls: 'bg-stone-100 text-stone-700' };
+        return `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${item.cls}">${item.text}</span>`;
+      }).join('');
+    }
+
+    // Filter Pills Click Handler
+    document.querySelectorAll('.filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach(b => {
+          b.classList.remove('active', 'bg-saffron-600', 'text-white');
+          b.classList.add('bg-cream-100', 'text-maroon-800');
+        });
+        btn.classList.add('active', 'bg-saffron-600', 'text-white');
+        btn.classList.remove('bg-cream-100', 'text-maroon-800');
+
+        activeFilter = btn.dataset.filter;
+        if (activeFilter === 'eclipse') {
+          setCalendarView('eclipse');
+        } else if (currentView === 'eclipse') {
+          setCalendarView('grid');
+        }
+        renderMonthGrid();
+        renderFullYearList();
+      });
+    });
+
+    // Real-time Search Input
+    document.getElementById('festival-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      if (searchQuery.trim().length > 0 && currentView === 'grid') {
+        setCalendarView('list');
+      }
+      renderMonthGrid();
+      renderFullYearList();
+    });
+
+    function setCalendarView(view) {
+      currentView = view;
+      const gridEl = document.getElementById('calendar-grid-container');
+      const listEl = document.getElementById('calendar-list-container');
+      const eclEl = document.getElementById('calendar-eclipse-container');
+
+      const btnGrid = document.getElementById('view-grid-btn');
+      const btnList = document.getElementById('view-list-btn');
+      const btnEcl = document.getElementById('view-eclipse-btn');
+
+      [btnGrid, btnList, btnEcl].forEach(b => {
+        b.classList.remove('bg-maroon-800', 'text-gold-300');
+        b.classList.add('bg-cream-100', 'text-stone-700');
+      });
+
+      gridEl.classList.add('hidden');
+      listEl.classList.add('hidden');
+      eclEl.classList.add('hidden');
+
+      if (view === 'grid') {
+        gridEl.classList.remove('hidden');
+        btnGrid.classList.add('bg-maroon-800', 'text-gold-300');
+        btnGrid.classList.remove('bg-cream-100', 'text-stone-700');
+      } else if (view === 'list') {
+        listEl.classList.remove('hidden');
+        btnList.classList.add('bg-maroon-800', 'text-gold-300');
+        btnList.classList.remove('bg-cream-100', 'text-stone-700');
+      } else if (view === 'eclipse') {
+        eclEl.classList.remove('hidden');
+        btnEcl.classList.add('bg-maroon-800', 'text-gold-300');
+        btnEcl.classList.remove('bg-cream-100', 'text-stone-700');
+      }
+    }
+
+    function openCalendarFocusMode() {
+      const el = document.getElementById('calendar-2027');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function highlightCalendarSection() {
+      setCalendarView('grid');
+    }
+
+    // Modal Display for Clicked Date
+    function openEventByDate(isoDate) {
+      const ev = EVENTS_2027.find(e => e.date === isoDate);
+      if (!ev) return;
+
+      const monthIdx = Number(isoDate.split('-')[1]) - 1;
+      document.getElementById('modal-badges').innerHTML = renderCategoryBadges(ev.cats);
+      document.getElementById('modal-title-hi').textContent = ev.hi;
+      document.getElementById('modal-title-en').textContent = ev.en;
+      document.getElementById('modal-date').textContent = formatDisplayDate(ev.date);
+      document.getElementById('modal-hindu-month').textContent = MONTHS_2027[monthIdx].hindu;
+      document.getElementById('modal-tithi').textContent = PENDING_TITHI;
+      document.getElementById('modal-muhurat').textContent = PENDING_MUHURAT;
+      document.getElementById('modal-desc').textContent = ev.desc;
+
+      const modal = document.getElementById('festival-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function showEmptyDateInfo(isoDate) {
+      const monthIdx = Number(isoDate.split('-')[1]) - 1;
+      document.getElementById('modal-badges').innerHTML = `<span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-100 text-maroon-800">नित्य दर्शन एवं आरती</span>`;
+      document.getElementById('modal-title-hi').textContent = 'नित्य मंदिर दर्शन एवं आरती';
+      document.getElementById('modal-title-en').textContent = 'Daily Temple Darshan & Aarti';
+      document.getElementById('modal-date').textContent = formatDisplayDate(isoDate);
+      document.getElementById('modal-hindu-month').textContent = MONTHS_2027[monthIdx].hindu;
+      document.getElementById('modal-tithi').textContent = PENDING_TITHI;
+      document.getElementById('modal-muhurat').textContent = 'प्रातः आरती: 5:30 AM – 7:30 AM | संध्या आरती: 6:00 PM – 7:30 PM';
+      document.getElementById('modal-desc').textContent = 'इस तिथि को कोई प्रमुख सूचीबद्ध पर्व नहीं है। मंदिर में प्रतिदिन की भाँति प्रातः एवं संध्या आरती तथा प्रभु श्री राम और माता जानकी के पावन दर्शन संपन्न होंगे।';
+
+      const modal = document.getElementById('festival-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeFestivalModal() {
+      const modal = document.getElementById('festival-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modal on outside click
+    document.getElementById('festival-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'festival-modal') closeFestivalModal();
+    });
+
+    /**
+     * 3. PHOTO GALLERY DATA (EASY TO UPDATE WITH REAL TEMPLE PHOTOS)
+     */
+    const GALLERY_ITEMS = [
+      {
+        cat: 'deities',
+        titleHi: 'प्रभु श्री राम एवं माता जानकी',
+        titleEn: 'Lord Shri Ram & Mata Janaki Darshan',
+        caption: 'गर्भगृह पावन दर्शन • संपादनीय फोटो स्लॉट 1',
+        accent: 'from-maroon-800 to-saffron-700',
+        icon: '🏹'
+      },
+      {
+        cat: 'temple',
+        titleHi: 'श्री श्री 108 राम जानकी मंदिर परिसर',
+        titleEn: 'Temple Architecture & Sanctum',
+        caption: 'विद्यापति नगर, जालपुरा • संपादनीय फोटो स्लॉट 2',
+        accent: 'from-amber-700 to-maroon-900',
+        icon: '🛕'
+      },
+      {
+        cat: 'aarti',
+        titleHi: 'प्रातः एवं संध्या महाआरती',
+        titleEn: 'Sacred Daily Aarti Ceremony',
+        caption: 'दीप प्रज्वलन एवं शंखनाद • संपादनीय फोटो स्लॉट 3',
+        accent: 'from-saffron-600 to-maroon-800',
+        icon: '🪔'
+      },
+      {
+        cat: 'festivals',
+        titleHi: 'श्री राम नवमी जन्मोत्सव',
+        titleEn: 'Shree Ram Navami Celebration',
+        caption: 'भव्य पुष्प श्रृंगार एवं भजन संध्या • संपादनीय फोटो स्लॉट 4',
+        accent: 'from-rose-800 to-amber-700',
+        icon: '🌺'
+      },
+      {
+        cat: 'deities',
+        titleHi: 'संकटमोचन श्री हनुमान जी',
+        titleEn: 'Shri Hanuman Ji Darshan',
+        caption: 'मंगलवार एवं शनिवार विशेष श्रृंगार • संपादनीय फोटो स्लॉट 5',
+        accent: 'from-orange-700 to-maroon-900',
+        icon: '🙏'
+      },
+      {
+        cat: 'festivals',
+        titleHi: 'दीपोत्सव एवं अन्नदान भंडारा',
+        titleEn: 'Deepotsav & Community Seva',
+        caption: 'श्रद्धालु प्रसाद वितरण • संपादनीय फोटो स्लॉट 6',
+        accent: 'from-maroon-900 to-amber-800',
+        icon: '✨'
+      }
+    ];
+
+    function renderGallery(category) {
+      const grid = document.getElementById('gallery-grid');
+      if (!grid) return;
+
+      const items = category === 'all' ? GALLERY_ITEMS : GALLERY_ITEMS.filter(i => i.cat === category);
+      grid.innerHTML = items.map(item => `
+        <div class="group rounded-3xl overflow-hidden bg-white shadow-divine border border-gold-500/30 hover:-translate-y-1 transition-all duration-300">
+          <div class="relative h-60 bg-gradient-to-br ${item.accent} p-6 flex flex-col items-center justify-center text-center text-cream-100 overflow-hidden">
+            <div class="w-20 h-20 rounded-full bg-white/15 border border-gold-300/50 flex items-center justify-center text-4xl mb-3 group-hover:scale-110 transition-transform duration-300">
+              ${item.icon}
+            </div>
+            <p class="font-hindiSerif text-xl font-bold text-gold-300">${item.titleHi}</p>
+            <p class="text-xs text-amber-100/80 mt-1">${item.titleEn}</p>
+            <span class="mt-3 px-3 py-0.5 rounded-full bg-black/30 text-[10px] text-gold-200 border border-gold-400/30">
+              [मंदिर फोटो यहाँ अपलोड करें]
+            </span>
+          </div>
+          <div class="p-4 flex items-center justify-between text-xs text-stone-600">
+            <span>${item.caption}</span>
+            <span class="font-bold text-maroon-800">॥ जय श्री राम ॥</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterGallery(cat) {
+      document.querySelectorAll('.gal-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-maroon-800', 'text-gold-300');
+        btn.classList.add('bg-cream-100', 'text-stone-700');
+      });
+      event.target.classList.add('active', 'bg-maroon-800', 'text-gold-300');
+      event.target.classList.remove('bg-cream-100', 'text-stone-700');
+      renderGallery(cat);
+    }
+  </script>
+</body>
+</html>
